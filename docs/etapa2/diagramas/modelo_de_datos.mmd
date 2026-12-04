@@ -1,0 +1,16 @@
+%% Modelo de datos propuesto (etapa 2)
+erDiagram
+  PERFIL_EDITORIAL ||--o{ PAQUETE_ACTIVO : incluye
+  PERFIL_EDITORIAL ||--|| POLITICA : usa
+  PERFIL_EDITORIAL ||--o| PERFIL_FORMATO : usa
+  PERFIL_EDITORIAL ||--o{ DICCIONARIO : usa
+  PERFIL_EDITORIAL ||--o{ RESOLUCION_CONFLICTO : define
+  PAQUETE ||--o{ REGLA : contiene
+  PAQUETE ||--o{ DICCIONARIO : puede_traer
+  REGLA ||--o{ EJEMPLO : prueba
+  REGLA ||--o{ EXCEPCION : admite
+  REGLA ||--o{ VERSION_REGLA : historial
+  REVISION ||--|| PERFIL_EDITORIAL : registra_version
+  REVISION ||--o{ OBSERVACION : produce
+  OBSERVACION }o--|| REGLA : generada_por
+  OBSERVACION ||--o| RETROALIMENTACION : recibe

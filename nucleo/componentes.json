@@ -1,0 +1,89 @@
+{
+ "_descripcion": "Componentes con versión fijada y huella SHA-256. preparar.py los descarga y verifica; si una huella no coincide, se detiene. Para actualizar un componente se cambia aquí la versión, el enlace y la huella, y se registra en docs/DECISIONES.md.",
+ "languagetool": {
+  "version": "6.6",
+  "licencia": "LGPL-2.1",
+  "origen": "https://languagetool.org/download/",
+  "url": "https://languagetool.org/download/LanguageTool-6.6.zip",
+  "sha256": "53600506b399bb5ffe1e4c8dec794fd378212f14aaf38ccef9b6f89314d11631",
+  "bytes": 251998221,
+  "huella": "medida por el proyecto el 2026-11-26 (el sitio no publica una suma oficial)",
+  "carpeta": "LanguageTool-6.6"
+ },
+ "java": {
+  "version": "Eclipse Temurin JRE 21.0.13+9",
+  "fecha": "2026-10-22",
+  "licencia": "GPL-2.0 con Classpath Exception",
+  "origen": "https://adoptium.net (API oficial: api.adoptium.net)",
+  "huella": "publicada por Adoptium",
+  "plataformas": {
+   "linux-x64": {
+    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_x64_linux_hotspot_21.0.13_9.tar.gz",
+    "archivo": "OpenJDK21U-jre_x64_linux_hotspot_21.0.13_9.tar.gz",
+    "sha256": "a535a1df9c6284d9618872984e026ae0352d1f7e9e0605425c0e6114f47351dd",
+    "bytes": 52181297
+   },
+   "linux-arm64": {
+    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13_9.tar.gz",
+    "archivo": "OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13_9.tar.gz",
+    "sha256": "b1734db7ade49c3f6acc6ae06233b8c2dd90e3e2f00f67000ae1c972aaa64d8c",
+    "bytes": 51266660
+   },
+   "mac-x64": {
+    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_x64_mac_hotspot_21.0.13_9.tar.gz",
+    "archivo": "OpenJDK21U-jre_x64_mac_hotspot_21.0.13_9.tar.gz",
+    "sha256": "c909674b1c10c261b9a3fb7e9c0efebd303e33f88a4fe84be7135b5e2d711f89",
+    "bytes": 41902098
+   },
+   "mac-arm64": {
+    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_aarch64_mac_hotspot_21.0.13_9.tar.gz",
+    "archivo": "OpenJDK21U-jre_aarch64_mac_hotspot_21.0.13_9.tar.gz",
+    "sha256": "225bab0a09491ef06835488cd942f5d2befa9a0410a2484f0c8bbcf7506ec09a",
+    "bytes": 47935740
+   },
+   "windows-x64": {
+    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_x64_windows_hotspot_21.0.13_9.zip",
+    "archivo": "OpenJDK21U-jre_x64_windows_hotspot_21.0.13_9.zip",
+    "sha256": "2332c0b4cff6bed722da3567c91d5e47568bcba863fa4945d0a8d6fc76158628",
+    "bytes": 49106397
+   }
+  }
+ },
+ "python": {
+  "version": "CPython 3.13.18 (python-build-standalone 20261026)",
+  "fecha": "2026-10-26",
+  "licencia": "PSF-2.0",
+  "origen": "https://github.com/astral-sh/python-build-standalone (espejo releases.astral.sh)",
+  "huella": "archivo SHA256SUMS oficial de la publicación",
+  "plataformas": {
+   "linux-x64": {
+    "url": "https://releases.astral.sh/github/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+    "archivo": "cpython-3.13.18+20261026-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+    "sha256": "df15fe60d3ff55bf9dcf25824b5572756bb8816ff93865a273d3301d7066a8b7"
+   },
+   "linux-arm64": {
+    "url": "https://releases.astral.sh/github/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz",
+    "archivo": "cpython-3.13.18+20261026-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz",
+    "sha256": "578d9da1983463ffb0c8c98ab0da2f18177f44069328eb0af847860c1eb05c3e"
+   },
+   "mac-x64": {
+    "url": "https://releases.astral.sh/github/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-x86_64-apple-darwin-install_only_stripped.tar.gz",
+    "archivo": "cpython-3.13.18+20261026-x86_64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "7412c19d896c99431b74a18a5643e110449a7f9590fbab179c3e5ab27b9aa9e3"
+   },
+   "mac-arm64": {
+    "url": "https://releases.astral.sh/github/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "archivo": "cpython-3.13.18+20261026-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "8392b6ea51d94391befb2c31ebe75463f045d0b69dfcf5e1bb3234e1f5fa3405"
+   },
+   "windows-x64": {
+    "url": "https://releases.astral.sh/github/python-build-standalone/releases/download/20261026/cpython-3.13.18%2B20261026-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "archivo": "cpython-3.13.18+20261026-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "sha256": "7369f7a35f261222a6ac8b3a87c1c88eeebee8af945d85346202591a64038dd3"
+   }
+  }
+ },
+ "no_soportadas": {
+  "windows-arm64": "Temurin 21.0.13+9 no publica JRE para Windows ARM; se puede usar un Java 17+ ya instalado (--usar-sistema)."
+ }
+}

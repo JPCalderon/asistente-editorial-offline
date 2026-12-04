@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistente editorial · Revista de Ejemplo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div id="app" v-cloak>
+    <header class="cabecera">
+      <div class="interior">
+        <a class="marca" href="#/documentos">
+          <span class="simbolo" aria-hidden="true"><span></span><span></span></span>
+          <span class="nombre">Revista de Ejemplo<small>Asistente editorial</small></span>
+        </a>
+        <nav class="principal" aria-label="Secciones">
+          <a href="#/documentos" :class="{activo: ruta.vista==='documentos' || ruta.vista==='expediente' || ruta.vista==='revision'}">Documentos</a>
+          <a href="#/reglas" :class="{activo: ruta.vista==='reglas'}">Reglas</a>
+          <a href="#/perfiles" :class="{activo: ruta.vista==='perfiles'}">Perfiles</a>
+          <a href="#/evaluacion" :class="{activo: ruta.vista==='evaluacion'}">Evaluación</a>
+          <a href="#/estado" :class="{activo: ruta.vista==='estado'}">Estado</a>
+        </nav>
+        <span class="indicador" :title="estado && estado.languagetool.direccion">
+          <span class="punto" :class="{ok: ltActivo}"></span>
+          LanguageTool {{ ltActivo ? 'activo' : 'no disponible' }}
+        </span>
+        <span class="indicador" title="Sin inicio de sesión por ahora">Usuario: {{ estado ? estado.usuario : '…' }}</span>
+      </div>
+    </header>
+
+    <main>
+      <component :is="vistaActual" :ruta="ruta" :estado="estado" @aviso="avisar" @refrescar-estado="cargarEstado"></component>
+    </main>
+
+    <footer class="pie">
+      <div class="interior">Procesamiento local, sin conexión a internet · LanguageTool (LGPL) y reglas deterministas · Sin inteligencia artificial</div>
+    </footer>
+
+    <div class="notificaciones" aria-live="polite">
+      <div v-for="n in notificaciones" :key="n.id" class="notificacion" :class="{error: n.error}">{{ n.texto }}</div>
+    </div>
+  </div>
+  <script src="vendor/vue.global.prod.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

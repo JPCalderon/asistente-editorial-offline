@@ -1,0 +1,15 @@
+%% Dependencias entre etapas (propuesta)
+flowchart LR
+  E0["0. Consolidación<br/>privacidad, Word, red"] --> E1["1. Infraestructura de reglas<br/>+ modelo documental"]
+  E1 --> E2["2. Hoja de estilo<br/>diccionarios, excepciones, zonas"]
+  E1 --> E5["5. Formato<br/>perfiles, clasificación, aplicar"]
+  E2 --> E3["3. APA 7 (ola 1)<br/>+ RAE prioritario"]
+  E1 --> E3
+  E3 --> E4["4. RAE / Fundéu (resto)"]
+  U["Verificación de Fundéu<br/>(usuaria)"] -.-> E4
+  E3 --> E6["6. APA 7 avanzado<br/>citas ↔ referencias"]
+  E5 --> E6
+  E1 --> E7["7. Comparación de versiones<br/>reglas candidatas"]
+  E2 --> E7
+  E1 --> E8["8. Evaluación<br/>(corpus desde la etapa 1)"]
+  E2 --> E9["9. Transferencia<br/>paquetes y perfiles"]

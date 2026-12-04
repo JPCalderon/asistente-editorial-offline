@@ -1,0 +1,1104 @@
+{
+ "id": "APA7",
+ "nombre": "APA 7 (adaptación al español)",
+ "version": "1.0.0",
+ "descripcion": "Citas, referencias y estructura según normas-apa.org (D-037). Todas como comentario o alerta.",
+ "licencia": "Datos del proyecto",
+ "compatible_con": ">=0.3.0",
+ "reglas": [
+  {
+   "id": "APA7.CITAS.ET_AL_FORMA",
+   "nombre": "Forma de «et al.»",
+   "descripcion": "«et al.» se escribe sin punto después de «et» y con punto después de «al».",
+   "deteccion": {
+    "tipo": "regex",
+    "patrones": [
+     {
+      "patron": "\\bet\\.\\s?al\\.?",
+      "sugerencia": "et al."
+     },
+     {
+      "patron": "\\bet\\sal(?![.\\w])",
+      "sugerencia": "et al."
+     }
+    ]
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Pérez et. al. (2019) sostienen que",
+     "Según Pérez et al (2019), la",
+     "(Pérez et.al., 2019)"
+    ],
+    "correctos": [
+     "Pérez et al. (2019) sostienen que"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/cuando-incluir-et-al-en-una-cita/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla",
+     "cita_bloque"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.Y_NO_AMPERSAND",
+   "nombre": "«y» entre autores",
+   "descripcion": "En español se usa «y» entre los autores de una cita, no «&».",
+   "deteccion": {
+    "tipo": "regex",
+    "patrones": [
+     {
+      "patron": "\\((?=[^()]*\\d{4})[^()&]*?\\s(?P<m>&)\\s",
+      "sugerencia": "y"
+     },
+     {
+      "patron": "[A-ZÁÉÍÓÚÑ][\\w'’-]+\\s(?P<m>&)\\s[A-ZÁÉÍÓÚÑ][\\w'’-]+\\s\\((?:\\d{4}[a-z]?|s\\.\\s?f\\.)",
+      "sugerencia": "y"
+     }
+    ]
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "(Pérez & Gómez, 2019)",
+     "Pérez & Gómez (2019) muestran"
+    ],
+    "correctos": [
+     "(Pérez y Gómez, 2019)",
+     "Pérez y Gómez (2019)"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "ADAP",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/como-citar-un-trabajo-de-dos-autores/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla",
+     "cita_bloque"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.SIN_COMA_ANTES_DE_Y",
+   "nombre": "Sin coma antes de «y» entre autores",
+   "descripcion": "Entre autores no va coma antes de «y».",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "[A-ZÁÉÍÓÚÑ][\\w'’-]+(?P<m>,)\\sy\\s[A-ZÁÉÍÓÚÑ][\\w'’-]+(?:,\\s(?:\\d{4}[a-z]?|s\\.\\s?f\\.)|\\s\\((?:\\d{4}[a-z]?|s\\.\\s?f\\.))",
+    "sugerencia": ""
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "(Pérez, y Gómez, 2019)",
+     "Pérez, y Gómez (2019) afirman"
+    ],
+    "correctos": [
+     "(Pérez y Gómez, 2019)",
+     "Ana, y luego Juan, llegaron."
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "medio",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "ADAP",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/como-citar-un-trabajo-de-dos-autores/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla",
+     "cita_bloque"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.COMA_AUTOR_ANIO",
+   "nombre": "Coma entre autor y año",
+   "descripcion": "En la cita parentética va una coma entre el autor y el año: «(Pérez, 2019)».",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "\\((?:[A-ZÁÉÍÓÚÑ][\\w'’-]+(?:\\s(?:y|&)\\s[A-ZÁÉÍÓÚÑ][\\w'’-]+|\\set al\\.)?)(?P<m>\\s)(?:\\d{4}[a-z]?|s\\.\\s?f\\.)(?=[),;])",
+    "sugerencia": ", "
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "como se observa (Pérez 2019).",
+     "(Pérez y Gómez 2020)"
+    ],
+    "correctos": [
+     "(Pérez, 2019)",
+     "(Ley 26150)",
+     "(enero 2019)"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/citas-con-mas-de-un-autor/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla",
+     "cita_bloque"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.PUNTO_Y_COMA_OBRAS",
+   "nombre": "Punto y coma entre obras",
+   "descripcion": "Varias obras dentro del mismo paréntesis se separan con punto y coma.",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "\\([^()]*?(?:\\d{4}[a-z]?|s\\.\\s?f\\.)(?P<m>,)\\s[A-ZÁÉÍÓÚÑ][\\w'’-]+[^()]*?,\\s(?:\\d{4}[a-z]?|s\\.\\s?f\\.)",
+    "sugerencia": ";"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "(Pérez, 2019, Gómez, 2020)"
+    ],
+    "correctos": [
+     "(Pérez, 2019; Gómez, 2020)",
+     "(Pérez, 2019, p. 4)"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/dos-trabajos-diferentes-en-la-misma-cita/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla",
+     "cita_bloque"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.FORMA_LOCALIZADOR",
+   "nombre": "Forma de los localizadores",
+   "descripcion": "Los localizadores se escriben «p.», «pp.» y «párr.».",
+   "deteccion": {
+    "tipo": "regex",
+    "patrones": [
+     {
+      "patron": "\\([^()]*\\d{4}[^()]*?,\\s(?P<m>p[áa]g\\.|pag)\\s?\\d",
+      "sugerencia": "p."
+     },
+     {
+      "patron": "\\([^()]*\\d{4}[^()]*?,\\s(?P<m>p[áa]gs\\.)\\s?\\d",
+      "sugerencia": "pp."
+     },
+     {
+      "patron": "\\([^()]*\\d{4}[^()]*?,\\s(?P<m>pp)\\s\\d",
+      "sugerencia": "pp."
+     },
+     {
+      "patron": "\\([^()]*\\d{4}[^()]*?,\\s(?P<m>p\\.)\\s?\\d{1,4}\\s?[-–]\\s?\\d",
+      "sugerencia": "pp."
+     }
+    ]
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "(Pérez, 2019, pág. 4)",
+     "(Pérez, 2019, págs. 4-5)",
+     "(Pérez, 2019, p. 4-5)"
+    ],
+    "correctos": [
+     "(Pérez, 2019, p. 4)",
+     "(Pérez, 2019, pp. 4-5)"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/cuando-incluir-numeros-de-pagina-en-citas/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla",
+     "cita_bloque"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.SIN_FECHA",
+   "nombre": "Sin fecha: «s.f.»",
+   "descripcion": "Una obra sin fecha se indica con «s.f.».",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "(?<![\\w/])(?P<m>s/f|S/F|S\\.\\s?F\\.|n\\.\\s?d\\.)(?![\\w/])",
+    "sugerencia": "s.f."
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "(Pérez, s/f)",
+     "(Pérez, n.d.)"
+    ],
+    "correctos": [
+     "(Pérez, s.f.)"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "ADAP",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/referencias/componentes/fecha-de-publicacion/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla",
+     "cita_bloque",
+     "referencia"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.ET_AL_TRES",
+   "nombre": "Tres o más autores: «et al.»",
+   "descripcion": "Con tres o más autores, APA 7 cita «Primer autor et al.» desde la primera cita (salvo que eso genere ambigüedad).",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "(?P<m>[A-ZÁÉÍÓÚÑ][\\w'’-]+,\\s[A-ZÁÉÍÓÚÑ][\\w'’-]+,?\\sy\\s[A-ZÁÉÍÓÚÑ][\\w'’-]+)(?:,\\s(?:\\d{4}[a-z]?|s\\.\\s?f\\.)|\\s\\((?:\\d{4}[a-z]?|s\\.\\s?f\\.))"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "(Pérez, Gómez y López, 2019)",
+     "Pérez, Gómez y López (2019) sostienen"
+    ],
+    "correctos": [
+     "(Pérez et al., 2019)"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "medio",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/citas-con-mas-de-un-autor/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla",
+     "cita_bloque"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.LOCALIZADOR_TEXTUAL",
+   "nombre": "Página en las citas textuales",
+   "descripcion": "Una cita textual indica la página (p.), el párrafo (párr.) o la marca de tiempo.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.localizador_textual"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Como dice Pérez (2019), «la escuela es un espacio de disputa permanente» en la región.",
+     "«La escuela es un espacio de disputa permanente» (Pérez, 2019)."
+    ],
+    "correctos": [
+     "«La escuela es un espacio de disputa permanente» (Pérez, 2019, p. 45).",
+     "Usamos el término «escuela» en sentido amplio."
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "medio",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/cuando-incluir-numeros-de-pagina-en-citas/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "explicacion": "La revista lo exige también en sus normas para autores.",
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.MISMO_AUTOR_ANIOS",
+   "nombre": "Años en orden (mismo autor)",
+   "descripcion": "Varias obras del mismo autor en una cita: años en orden cronológico; «en prensa» al final.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.anios_mismo_autor"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "(Holguín, 2003, 2001)"
+    ],
+    "correctos": [
+     "(Holguín, 2001, 2003)"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/citas-con-mas-de-un-autor/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.SIN_REFERENCIA",
+   "nombre": "Cita sin referencia",
+   "descripcion": "La cita no tiene una entrada con ese autor y año en la lista de referencias.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.citas_referencias",
+    "parametros": {
+     "resultado": "sin_referencia"
+    }
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Según Pérez (2019), algo.\nREF: Gómez, A. (2018). Título. Editorial."
+    ],
+    "correctos": [
+     "Según Pérez (2019), algo.\nREF: Pérez, J. (2019). Título. Editorial.",
+     "Como dijo el autor, «Pérez (2019) se equivoca» en todo.\nREF: Gómez, A. (2018). Título."
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "citas_referencias",
+   "riesgo": "medio",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/referencias/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "explicacion": "Se compara solo la estructura: no se consulta ninguna base externa.",
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.ANO_DISTINTO",
+   "nombre": "Cita y referencia no coinciden",
+   "descripcion": "Hay una referencia del mismo autor con otro año (o un apellido muy parecido).",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.citas_referencias",
+    "parametros": {
+     "resultado": "inconsistencia"
+    }
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Según Pérez (2019), algo.\nREF: Pérez, J. (2018). Título."
+    ],
+    "correctos": [
+     "Según Pérez (2019), algo.\nREF: Pérez, J. (2019). Título."
+    ]
+   },
+   "clase": "alerta_interpretacion",
+   "categoria": "citas_referencias",
+   "riesgo": "medio",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/referencias/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.CITAS.AMBIGUA",
+   "nombre": "Cita ambigua",
+   "descripcion": "Varias referencias posibles con el mismo autor y año: conviene distinguirlas con sufijos.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.citas_referencias",
+    "parametros": {
+     "resultado": "ambigua"
+    }
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Según Pérez (2019), algo.\nREF: Pérez, J. (2019). Uno.\nREF: Pérez, J. (2019). Dos."
+    ],
+    "correctos": [
+     "Según Pérez (2019a), algo.\nREF: Pérez, J. (2019a). Uno.\nREF: Pérez, J. (2019b). Dos."
+    ]
+   },
+   "clase": "alerta_interpretacion",
+   "categoria": "citas_referencias",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/citas/citar-obras-de-un-mismo-autor-publicadas-en-el-mismo-ano/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.NO_CITADA",
+   "nombre": "Referencia no citada",
+   "descripcion": "La entrada de la lista no parece citada en el texto.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.citas_referencias",
+    "parametros": {
+     "resultado": "no_citada"
+    }
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Según Pérez (2019), algo.\nREF: Pérez, J. (2019). Título.\nREF: Gómez, A. (2018). Otro."
+    ],
+    "correctos": [
+     "Según Pérez (2019), algo.\nREF: Pérez, J. (2019). Título."
+    ]
+   },
+   "clase": "alerta_interpretacion",
+   "categoria": "citas_referencias",
+   "riesgo": "medio",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/referencias/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.SECCION",
+   "nombre": "Sección «Referencias»",
+   "descripcion": "Si el texto tiene citas, debe tener la sección «Referencias».",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.seccion_referencias"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Según Pérez (2019), algo."
+    ],
+    "correctos": [
+     "Según Pérez (2019), algo.\nREF: Pérez, J. (2019). Título."
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "referencias",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "REVISTA",
+    "titulo": "Normas para autores de Revista de Ejemplo (ficticias)",
+    "verificada": true
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.Y_NO_AMPERSAND",
+   "nombre": "«y» antes del último autor",
+   "descripcion": "En la lista de referencias en español se usa «y» antes del último autor, no «&».",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": ",\\s(?P<m>&)\\s(?=[A-ZÁÉÍÓÚÑ])",
+    "sugerencia": "y"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "REF: Pérez, J., & Gómez, A. (2019). Título."
+    ],
+    "correctos": [
+     "REF: Pérez, J., y Gómez, A. (2019). Título."
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "referencias",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "ADAP",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/referencias/componentes/autor-editor/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "referencia"
+    ],
+    "excluye": [
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.SIN_ET_AL",
+   "nombre": "Sin «et al.» en la lista",
+   "descripcion": "En la lista de referencias se escriben hasta 20 autores; «et al.» es para las citas.",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "\\bet\\.?\\s?al\\.?"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "REF: Pérez, J., et al. (2019). Título."
+    ],
+    "correctos": [
+     "REF: Pérez, J., Gómez, A., y López, M. (2019). Título."
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "referencias",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/referencias/componentes/autor-editor/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "referencia"
+    ],
+    "excluye": [
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.DOI_FORMATO",
+   "nombre": "Formato del DOI",
+   "descripcion": "El DOI se escribe como enlace: https://doi.org/…",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "(?P<m>\\b(?:doi:\\s?|DOI:\\s?|https?://dx\\.doi\\.org/|http://doi\\.org/))(?=10\\.\\d)",
+    "sugerencia": "https://doi.org/"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "REF: Pérez, J. (2019). Título. Revista, 3(2), 1-10. doi:10.1234/abc"
+    ],
+    "correctos": [
+     "REF: Pérez, J. (2019). Título. Revista, 3(2), 1-10. https://doi.org/10.1234/abc"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "referencias",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/referencias/dois-y-urls/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "referencia",
+     "cuerpo"
+    ],
+    "excluye": []
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.SIN_PUNTO_TRAS_ENLACE",
+   "nombre": "Sin punto después del enlace",
+   "descripcion": "No va punto final después de un DOI o una URL.",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "(?:https?://|doi\\.org/)\\S+?(?P<m>\\.)\\s*$",
+    "sugerencia": ""
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "REF: Pérez, J. (2019). Título. https://doi.org/10.1234/abc."
+    ],
+    "correctos": [
+     "REF: Pérez, J. (2019). Título. https://doi.org/10.1234/abc"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "referencias",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/referencias/dois-y-urls/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "referencia"
+    ],
+    "excluye": []
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.ABREVIATURAS_ES",
+   "nombre": "Abreviaturas en español",
+   "descripcion": "En la adaptación al español: «s.f.», «núm.», «cap.», «Trad.» (no «n.d.», «No.», «chap.», «Trans.»).",
+   "deteccion": {
+    "tipo": "regex",
+    "patrones": [
+     {
+      "patron": "\\b(?P<m>n\\.\\s?d\\.)",
+      "sugerencia": "s.f."
+     },
+     {
+      "patron": "\\b(?P<m>No\\.)(?=\\s?\\d)",
+      "sugerencia": "núm."
+     },
+     {
+      "patron": "\\b(?P<m>[Cc]hap\\.)",
+      "sugerencia": "cap."
+     },
+     {
+      "patron": "\\((?P<m>Trans\\.)",
+      "sugerencia": "Trad."
+     }
+    ]
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "REF: Pérez, J. (n.d.). Título.",
+     "REF: Pérez, J. (2019). Título. Revista, 3(No. 2)."
+    ],
+    "correctos": [
+     "REF: Pérez, J. (s.f.). Título."
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "referencias",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "ADAP",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/redaccion/abreviaturas-para-el-estilo-apa-en-espanol/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "referencia"
+    ],
+    "excluye": [
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.ORDEN_ALFABETICO",
+   "nombre": "Orden alfabético de la lista",
+   "descripcion": "La lista va en orden alfabético letra por letra del primer apellido (sin partículas); mismo autor, por año.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.orden_referencias"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Según Pérez (2019) y Gómez (2018).\nREF: Pérez, J. (2019). Uno.\nREF: Gómez, A. (2018). Dos."
+    ],
+    "correctos": [
+     "Según Pérez (2019) y Gómez (2018).\nREF: Gómez, A. (2018). Dos.\nREF: Pérez, J. (2019). Uno."
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "referencias",
+   "riesgo": "medio",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/referencias/orden-de-la-lista-de-referencias/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.DUPLICADAS",
+   "nombre": "Referencias repetidas",
+   "descripcion": "La misma entrada aparece dos veces en la lista.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.referencias_duplicadas"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Pérez (2019).\nREF: Pérez, J. (2019). Uno.\nREF: Pérez, J. (2019). Uno."
+    ],
+    "correctos": [
+     "Pérez (2019).\nREF: Pérez, J. (2019). Uno."
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "referencias",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.REF.SANGRIA_FRANCESA",
+   "nombre": "Sangría francesa",
+   "descripcion": "Las referencias llevan sangría francesa de 1,27 cm.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.sangria_francesa"
+   },
+   "ejemplos": {
+    "incorrectos": [],
+    "correctos": []
+   },
+   "clase": "error_normativo",
+   "categoria": "referencias",
+   "riesgo": "bajo",
+   "accion_predeterminada": "alerta",
+   "activa_por_defecto": false,
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/formato/alineacion-y-sangria/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "explicacion": "Apagada por defecto: la verifica el perfil de formato de la revista (RE-FORMATO), para no duplicar.",
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.FORMATO.ENCABEZADOS_SIN_NUMERO",
+   "nombre": "Encabezados sin numerar",
+   "descripcion": "Los encabezados no se numeran ni se marcan con letras (APA y la revista).",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "^\\s*(?P<m>\\d{1,2}\\.(?:\\d{1,2}\\.?)?(?:\\d{1,2}\\.?)?\\s|\\d{1,2}\\s(?=[A-ZÁÉÍÓÚÑ])|[IVXLC]{1,6}\\.\\s|[a-z]\\)\\s)",
+    "sugerencia": ""
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "1. Introducción",
+     "II. Marco teórico"
+    ],
+    "correctos": [
+     "Introducción"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "formato",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/formato/titulos-y-subtitulos/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "titulos"
+    ],
+    "excluye": []
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.ESTRUCTURA.TABLAS_FIGURAS",
+   "nombre": "Tablas y figuras",
+   "descripcion": "Tablas y figuras numeradas en orden y mencionadas en el texto.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.tablas_figuras"
+   },
+   "ejemplos": {
+    "incorrectos": [],
+    "correctos": []
+   },
+   "clase": "error_normativo",
+   "categoria": "estructura",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/estructura/tablas/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.ESTRUCTURA.NOTAS_MANUALES",
+   "nombre": "Notas al pie automáticas",
+   "descripcion": "Las notas al pie usan la función automática de Word, no números en superíndice escritos a mano.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "apa.notas_manuales"
+   },
+   "ejemplos": {
+    "incorrectos": [],
+    "correctos": []
+   },
+   "clase": "preferencia_editorial",
+   "categoria": "estructura",
+   "riesgo": "bajo",
+   "accion_predeterminada": "alerta",
+   "fuente": {
+    "tipo": "REVISTA",
+    "titulo": "Normas para autores de Revista de Ejemplo (ficticias)",
+    "verificada": true
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.ESTILO.ORACION_CON_CIFRA",
+   "nombre": "Oración que empieza con cifra",
+   "descripcion": "Conviene no empezar una oración con una cifra: escribirla en palabras o reformular.",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "(?:^|[.!?]\\s)(?P<m>\\d+)(?=\\s)"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Hubo cambios. 25 personas respondieron."
+    ],
+    "correctos": [
+     "Veinticinco personas respondieron."
+    ]
+   },
+   "clase": "sugerencia_estilo",
+   "categoria": "estilo",
+   "riesgo": "medio",
+   "accion_predeterminada": "alerta",
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/estilo/numeros/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "APA7.ESTILO.NUMEROS_PALABRAS",
+   "nombre": "Números del cero al nueve en palabras",
+   "descripcion": "APA escribe del cero al nueve en palabras.",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "(?<![\\d.,])(?P<m>[0-9])(?![\\d.,%])\\s(?=[a-záéíóúñ])"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Se entrevistó a 5 docentes."
+    ],
+    "correctos": [
+     "Se entrevistó a cinco docentes."
+    ]
+   },
+   "clase": "preferencia_editorial",
+   "categoria": "estilo",
+   "riesgo": "alto",
+   "accion_predeterminada": "alerta",
+   "activa_por_defecto": false,
+   "fuente": {
+    "tipo": "APA",
+    "titulo": "normas-apa.org (fuente adoptada por la revista, D-037)",
+    "url": "https://normas-apa.org/estilo/numeros/",
+    "edicion": "APA 7",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi"
+    ]
+   },
+   "explicacion": "Apagada: choca con convenciones del español y requiere una decisión de la revista (K3).",
+   "estado_validacion": "validada_pruebas"
+  }
+ ]
+}

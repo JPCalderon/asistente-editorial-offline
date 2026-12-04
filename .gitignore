@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+datos/
+.venv/
+componentes/
+dist/
+
+# Privacidad (D-015, D-040): ningún artículo real en el repositorio.
+# Los .docx de prueba son ficticios y van en articulos/ o se generan en las pruebas.
+docs/**/*.docx
+
+# Ruta local a los componentes de un paquete (iniciar-desarrollo.bat).
+componentes.local

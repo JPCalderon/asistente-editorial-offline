@@ -1,0 +1,148 @@
+{
+ "id": "FUNDEU",
+ "nombre": "FundéuRAE (a verificar)",
+ "version": "1.0.0",
+ "descripcion": "Recomendaciones frecuentes de FundéuRAE. APAGADAS hasta que la usuaria verifique las fuentes: el sitio bloquea el acceso automatizado.",
+ "licencia": "Datos del proyecto",
+ "compatible_con": ">=0.3.0",
+ "reglas": [
+  {
+   "id": "FUNDEU.LEXICO.A_NIVEL_DE",
+   "nombre": "«a nivel de»",
+   "descripcion": "Fundéu suele recomendar evitar «a nivel de» cuando no alude a una altura o un nivel real.",
+   "deteccion": {
+    "tipo": "palabra",
+    "formas": [
+     "a nivel de"
+    ]
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Se analizó a nivel de la región."
+    ],
+    "correctos": [
+     "Se analizó en la región."
+    ]
+   },
+   "clase": "sugerencia_estilo",
+   "categoria": "lexico",
+   "riesgo": "medio",
+   "accion_predeterminada": "alerta",
+   "activa_por_defecto": false,
+   "fuente": {
+    "tipo": "FUNDEU",
+    "titulo": "FundéuRAE (pendiente de verificación por la usuaria)",
+    "url": "https://www.fundeu.es/",
+    "verificada": false
+   },
+   "estado_validacion": "sin_validar"
+  },
+  {
+   "id": "FUNDEU.LEXICO.EN_BASE_A",
+   "nombre": "«en base a»",
+   "descripcion": "Fundéu suele preferir «con base en», «sobre la base de» o «según».",
+   "deteccion": {
+    "tipo": "palabra",
+    "formas": [
+     "en base a"
+    ]
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Se decidió en base a los datos."
+    ],
+    "correctos": [
+     "Se decidió con base en los datos."
+    ]
+   },
+   "sugerencia": "con base en",
+   "clase": "sugerencia_estilo",
+   "categoria": "lexico",
+   "riesgo": "bajo",
+   "accion_predeterminada": "alerta",
+   "activa_por_defecto": false,
+   "fuente": {
+    "tipo": "FUNDEU",
+    "titulo": "FundéuRAE (pendiente de verificación por la usuaria)",
+    "url": "https://www.fundeu.es/",
+    "verificada": false
+   },
+   "estado_validacion": "sin_validar"
+  },
+  {
+   "id": "FUNDEU.LEXICO.DE_CARA_A",
+   "nombre": "«de cara a»",
+   "descripcion": "Fundéu suele recomendar alternativas a «de cara a» con sentido de finalidad («para», «con vistas a»).",
+   "deteccion": {
+    "tipo": "palabra",
+    "formas": [
+     "de cara a"
+    ]
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Se trabajó de cara a las elecciones."
+    ],
+    "correctos": [
+     "Se trabajó con vistas a las elecciones."
+    ]
+   },
+   "clase": "sugerencia_estilo",
+   "categoria": "lexico",
+   "riesgo": "medio",
+   "accion_predeterminada": "alerta",
+   "activa_por_defecto": false,
+   "fuente": {
+    "tipo": "FUNDEU",
+    "titulo": "FundéuRAE (pendiente de verificación por la usuaria)",
+    "url": "https://www.fundeu.es/",
+    "verificada": false
+   },
+   "estado_validacion": "sin_validar"
+  },
+  {
+   "id": "FUNDEU.ORTOTIPOGRAFIA.COMILLAS_LATINAS",
+   "nombre": "Comillas latinas",
+   "descripcion": "Se recomiendan las comillas latinas («») como primera opción; las inglesas para un segundo nivel.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "estilo.comillas_primer_nivel",
+    "filtrar_zonas": true
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Lo llamó “progreso” sin más."
+    ],
+    "correctos": [
+     "Lo llamó «progreso» sin más.",
+     "«Dijo “basta” y se fue»"
+    ]
+   },
+   "clase": "preferencia_editorial",
+   "categoria": "ortotipografia",
+   "riesgo": "medio",
+   "accion_predeterminada": "alerta",
+   "activa_por_defecto": false,
+   "fuente": {
+    "tipo": "FUNDEU",
+    "titulo": "FundéuRAE (pendiente de verificación por la usuaria)",
+    "url": "https://www.fundeu.es/",
+    "verificada": false
+   },
+   "estado_validacion": "sin_validar",
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla"
+    ],
+    "excluye": [
+     "url",
+     "doi",
+     "correo"
+    ]
+   }
+  }
+ ],
+ "activo_por_defecto": false
+}

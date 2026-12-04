@@ -1,0 +1,35 @@
+# Núcleo en contenedor, SIN salida a internet.
+#   docker compose -f nucleo/docker/compose.yaml up -d      → http://127.0.0.1:8765
+#
+# - «nucleo» solo está en la red «interna» (internal: true): Docker le impide
+#   cualquier conexión hacia afuera.
+# - «puerta» es un reenviador mínimo (puerta.py, sin dependencias) que publica
+#   la app SOLO en 127.0.0.1 de la máquina anfitriona.
+name: asistente-editorial
+services:
+  nucleo:
+    build:
+      context: ../..
+      dockerfile: nucleo/docker/Dockerfile
+    image: asistente-editorial-nucleo:local
+    environment:
+      EA_HOST: "0.0.0.0"   # la app escucha en la red interna, solo alcanzable por «puerta»
+    volumes:
+      - datos:/datos
+      - ../../articulos:/articulos:ro
+    networks: [interna]
+    restart: unless-stopped
+  puerta:
+    image: asistente-editorial-nucleo:local
+    command: ["componentes/python/python/bin/python3", "nucleo/docker/puerta.py", "0.0.0.0:8765", "nucleo:8765"]
+    ports:
+      - "127.0.0.1:8765:8765"
+    networks: [interna, publica]
+    depends_on: [nucleo]
+    restart: unless-stopped
+networks:
+  interna:
+    internal: true
+  publica: {}
+volumes:
+  datos: {}

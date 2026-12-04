@@ -1,0 +1,1681 @@
+{
+ "version": 2,
+ "descripcion": "Política de resolución de las observaciones (LanguageTool y paquetes de reglas). Para cada regla o categoría se elige qué hacer: 'cambio' (se aplica como control de cambios en la copia), 'comentario' (se deja como comentario de Word), 'alerta' (solo en el informe) o 'ignorar' (la regla no se ejecuta). Las posibles citas textuales nunca se modifican, aunque la política diga 'cambio'. Generada con: python -m app.catalogo --politica",
+ "orden_de_prioridad": "1) posible cita -> comentario; 2) criterios especiales; 3) regla; 4) categoría; 5) por_defecto",
+ "por_defecto": "comentario",
+ "reglas": {
+  "WHITESPACE_RULE": {
+   "accion": "cambio",
+   "nota": "Espacios múltiples entre palabras."
+  },
+  "COMMA_PARENTHESIS_WHITESPACE": {
+   "accion": "cambio",
+   "nota": "Espacio indebido antes de coma, punto o paréntesis de cierre."
+  },
+  "DOUBLE_PUNCTUATION": {
+   "accion": "cambio",
+   "nota": "Signo de puntuación duplicado."
+  },
+  "ESPACIO_DESPUES_DE_PUNTO": {
+   "accion": "cambio",
+   "nota": "Falta el espacio después de un punto."
+  },
+  "COMILLAS_TIPOGRAFICAS": {
+   "accion": "comentario"
+  },
+  "GUION_LARGO": {
+   "accion": "comentario"
+  },
+  "PUNTOS_SUSPENSIVOS": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_ADJ_NOUN": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_ADJ_NOUN_AREA": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_DET_ABREV": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_DET_ADJ": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_DET_DET": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_DET_GN": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_DET_NOUN": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_DET_NOUN_EXCEPTIONS": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_NUMERAL_GENDER": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_NUMERAL_PLURAL": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_ORDINALS": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_PARTICIPLE_NOUN": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_POSTPONED_ADJ": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_QUEDAR_VP": {
+   "accion": "comentario"
+  },
+  "AGRREMENT_NUMBER": {
+   "accion": "comentario"
+  },
+  "BUENAS_TARDES": {
+   "accion": "comentario"
+  },
+  "CONCORDANCIA_ADJECTIVOS_NEUTROS": {
+   "accion": "comentario"
+  },
+  "DAR_POR_HECHO_EL": {
+   "accion": "comentario"
+  },
+  "DET_FEM_NOM_FEM": {
+   "accion": "comentario"
+  },
+  "EL_AGRAVANTE": {
+   "accion": "comentario"
+  },
+  "LAS_NUMBER_MALE": {
+   "accion": "comentario"
+  },
+  "LOS_MAPUCHE": {
+   "accion": "comentario"
+  },
+  "LOS_NUMBER_FEMALE": {
+   "accion": "comentario"
+  },
+  "LO_LA": {
+   "accion": "comentario"
+  },
+  "LO_LOS": {
+   "accion": "comentario"
+  },
+  "MUCHO_MAS_EDAD": {
+   "accion": "comentario"
+  },
+  "NOUN_PLURAL": {
+   "accion": "comentario"
+  },
+  "NOUN_PLURAL2": {
+   "accion": "comentario"
+  },
+  "NOUN_SINGULAR": {
+   "accion": "comentario"
+  },
+  "NUMERO_DE_SG_PL": {
+   "accion": "comentario"
+  },
+  "POSTPONED_ADJ_PARTICULAR": {
+   "accion": "comentario"
+  },
+  "PRIMERO_PRIMER": {
+   "accion": "comentario"
+  },
+  "PRIMER_PRIMERA": {
+   "accion": "comentario"
+  },
+  "TENER_PREVISTO_EL": {
+   "accion": "comentario"
+  },
+  "TODA_EL_AGUA": {
+   "accion": "comentario"
+  },
+  "TODO_EL": {
+   "accion": "comentario"
+  },
+  "TODO_LO": {
+   "accion": "comentario"
+  },
+  "TODO_MODO": {
+   "accion": "comentario"
+  },
+  "UNO_DE_LAS": {
+   "accion": "comentario"
+  },
+  "UNO_UNOS": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_GUSTAR": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_PRONOUNSUBJECT_VERB": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_SUBJECT_VERB_PL_SG": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_SUBJECT_VERB_SG_PL": {
+   "accion": "comentario"
+  },
+  "AGREEMENT_VERB_PARTICIPLE": {
+   "accion": "comentario"
+  },
+  "CONCORDANCIAS_ATRIBUTO": {
+   "accion": "comentario"
+  },
+  "ESTE_ESE_AQUEL_ADJETIVO": {
+   "accion": "comentario"
+  },
+  "ESTE_ESE_AQUEL_NOTILDE": {
+   "accion": "comentario"
+  },
+  "ET_ALII": {
+   "accion": "comentario"
+  },
+  "MONOSILABOS": {
+   "accion": "comentario"
+  },
+  "O_NO_TILDE": {
+   "accion": "comentario"
+  },
+  "SOLO": {
+   "accion": "comentario"
+  },
+  "ESO": {
+   "accion": "comentario"
+  },
+  "HOMO": {
+   "accion": "comentario"
+  },
+  "MAYUSCULAS_INICIO_FRASE": {
+   "accion": "comentario"
+  },
+  "MAY_ABREVIATURA": {
+   "accion": "comentario"
+  },
+  "MIN_DIAS_SEMANA": {
+   "accion": "comentario"
+  },
+  "MIN_ESTACIONES": {
+   "accion": "comentario"
+  },
+  "MIN_MESES": {
+   "accion": "comentario"
+  },
+  "UPPERCASE_SENTENCE_START": {
+   "accion": "comentario"
+  },
+  "WHATSAPP": {
+   "accion": "comentario"
+  },
+  "SPANISH_WRONG_WORD_IN_CONTEXT": {
+   "accion": "comentario"
+  },
+  "ABAJO": {
+   "accion": "comentario"
+  },
+  "ADVERBIO_MENTE": {
+   "accion": "comentario"
+  },
+  "AH_HA": {
+   "accion": "comentario"
+  },
+  "ALA_A_LA": {
+   "accion": "comentario"
+  },
+  "ANO": {
+   "accion": "comentario"
+  },
+  "ASIENDO_HACIENDO": {
+   "accion": "comentario"
+  },
+  "AVECES": {
+   "accion": "comentario"
+  },
+  "AYA_HAYA": {
+   "accion": "comentario"
+  },
+  "A_FINALES": {
+   "accion": "comentario"
+  },
+  "A_FINES": {
+   "accion": "comentario"
+  },
+  "A_VER_HABER": {
+   "accion": "comentario"
+  },
+  "BOCABAJO": {
+   "accion": "comentario"
+  },
+  "CASA_CADA": {
+   "accion": "comentario"
+  },
+  "CONFUSION_AL_LA": {
+   "accion": "comentario"
+  },
+  "CONFUSION_ELE_I": {
+   "accion": "comentario"
+  },
+  "CONFUSION_I_EXCLAMACION": {
+   "accion": "comentario"
+  },
+  "CON_O_SIN": {
+   "accion": "comentario"
+  },
+  "DEBIDO_AUN": {
+   "accion": "comentario"
+  },
+  "DEBIDO_QUE": {
+   "accion": "comentario"
+  },
+  "DEL_LA": {
+   "accion": "comentario"
+  },
+  "DENUDO": {
+   "accion": "comentario"
+  },
+  "DESDE": {
+   "accion": "comentario"
+  },
+  "DESDE_EL": {
+   "accion": "comentario"
+  },
+  "DES_DE": {
+   "accion": "comentario"
+  },
+  "DE_BASA": {
+   "accion": "comentario"
+  },
+  "DE_LA": {
+   "accion": "comentario"
+  },
+  "DE_LAS": {
+   "accion": "comentario"
+  },
+  "DURANTE_A": {
+   "accion": "comentario"
+  },
+  "DURANTE_AL": {
+   "accion": "comentario"
+  },
+  "EL_LA_EN_LA": {
+   "accion": "comentario"
+  },
+  "ENSERIO": {
+   "accion": "comentario"
+  },
+  "ERAR": {
+   "accion": "comentario"
+  },
+  "ESO_ESE": {
+   "accion": "comentario"
+  },
+  "ESO_ESOS": {
+   "accion": "comentario"
+  },
+  "ESTABAMOS": {
+   "accion": "comentario"
+  },
+  "ESTAR_PARTICIPIO_GERUNDIO": {
+   "accion": "comentario"
+  },
+  "ESTO_ESTE": {
+   "accion": "comentario"
+  },
+  "ES_SPLIT_WORDS": {
+   "accion": "comentario"
+  },
+  "ETA_ESTA": {
+   "accion": "comentario"
+  },
+  "E_L": {
+   "accion": "comentario"
+  },
+  "E_SINGLE_CHAR": {
+   "accion": "comentario"
+  },
+  "HABER_A_VER": {
+   "accion": "comentario"
+  },
+  "HABER_DE_INFINITIVO": {
+   "accion": "comentario"
+  },
+  "HA_A": {
+   "accion": "comentario"
+  },
+  "HEMO_HEMOS": {
+   "accion": "comentario"
+  },
+  "HE_HA": {
+   "accion": "comentario"
+  },
+  "HICO": {
+   "accion": "comentario"
+  },
+  "HOLA_OLA": {
+   "accion": "comentario"
+  },
+  "IR_GERUNDIO": {
+   "accion": "comentario"
+  },
+  "IR_PARTICIPIO_GERUNDIO": {
+   "accion": "comentario"
+  },
+  "JAMAS": {
+   "accion": "comentario"
+  },
+  "JOHNS_HOPKINS": {
+   "accion": "comentario"
+  },
+  "JUNTO_A": {
+   "accion": "comentario"
+  },
+  "LAMO_LLAMO": {
+   "accion": "comentario"
+  },
+  "LAQUE": {
+   "accion": "comentario"
+  },
+  "LARDO_LARGO": {
+   "accion": "comentario"
+  },
+  "LEE_LE": {
+   "accion": "comentario"
+  },
+  "LES_LAS": {
+   "accion": "comentario"
+  },
+  "MAMA": {
+   "accion": "comentario"
+  },
+  "MANA_MAMA": {
+   "accion": "comentario"
+  },
+  "MANTELO": {
+   "accion": "comentario"
+  },
+  "MORTANDAD": {
+   "accion": "comentario"
+  },
+  "OJALA": {
+   "accion": "comentario"
+  },
+  "OLA_HOLA": {
+   "accion": "comentario"
+  },
+  "ORA_HORA": {
+   "accion": "comentario"
+  },
+  "ORIGINAL_ORIGINAR": {
+   "accion": "comentario"
+  },
+  "PAPA": {
+   "accion": "comentario"
+  },
+  "PARA_MI_ERA": {
+   "accion": "comentario"
+  },
+  "PAR_POR": {
+   "accion": "comentario"
+  },
+  "PODAR_PODER": {
+   "accion": "comentario"
+  },
+  "POR_NO": {
+   "accion": "comentario"
+  },
+  "PRESA_PRENSA": {
+   "accion": "comentario"
+  },
+  "PRONOMBRE_ENCLITICO_SEPARADO": {
+   "accion": "comentario"
+  },
+  "PRONOMBRE_SIN_VERBO": {
+   "accion": "comentario"
+  },
+  "REBELAR_REVELAR": {
+   "accion": "comentario"
+  },
+  "REVERTIR_REVESTIR": {
+   "accion": "comentario"
+  },
+  "SABER_SABES_": {
+   "accion": "comentario"
+  },
+  "SIDO": {
+   "accion": "comentario"
+  },
+  "SIN_EMBRAGO": {
+   "accion": "comentario"
+  },
+  "SON_CON": {
+   "accion": "comentario"
+  },
+  "SUBJUNTIVO_INFINITIVO": {
+   "accion": "comentario"
+  },
+  "TAL_TAN": {
+   "accion": "comentario"
+  },
+  "TENER_QUE_INFINITIVO": {
+   "accion": "comentario"
+  },
+  "U_NO": {
+   "accion": "comentario"
+  },
+  "VEMOS_HEMOS": {
+   "accion": "comentario"
+  },
+  "VEN": {
+   "accion": "comentario"
+  },
+  "VES_VEZ": {
+   "accion": "comentario"
+  },
+  "VE_LE": {
+   "accion": "comentario"
+  },
+  "VULVA_VUELVA": {
+   "accion": "comentario"
+  },
+  "WRONG_IMPERATIVE": {
+   "accion": "comentario"
+  },
+  "APESAR": {
+   "accion": "comentario"
+  },
+  "ARA": {
+   "accion": "comentario"
+  },
+  "AUNQUE": {
+   "accion": "comentario"
+  },
+  "A_TRAVES": {
+   "accion": "comentario"
+  },
+  "CAYO": {
+   "accion": "comentario"
+  },
+  "CENYO": {
+   "accion": "comentario"
+  },
+  "CUALQUIERA": {
+   "accion": "comentario"
+  },
+  "CUIDAD_CIUDAD": {
+   "accion": "comentario"
+  },
+  "DESDE_ERA": {
+   "accion": "comentario"
+  },
+  "EL_MENOS": {
+   "accion": "comentario"
+  },
+  "ES_SPLIT_WORDS_HYPHEN": {
+   "accion": "comentario"
+  },
+  "GOOGLE_DOC": {
+   "accion": "comentario"
+  },
+  "HAZMERREIR": {
+   "accion": "comentario"
+  },
+  "LAS_MILES": {
+   "accion": "comentario"
+  },
+  "LA_A": {
+   "accion": "comentario"
+  },
+  "LA_ESTA": {
+   "accion": "comentario"
+  },
+  "MASTATE": {
+   "accion": "comentario"
+  },
+  "PERSONES": {
+   "accion": "comentario"
+  },
+  "PLURALS": {
+   "accion": "comentario"
+  },
+  "SE_LO_ENTREGADA": {
+   "accion": "comentario"
+  },
+  "TAJO_TRAJO": {
+   "accion": "comentario"
+  },
+  "TARTA_TRATA": {
+   "accion": "comentario"
+  },
+  "TE_NO": {
+   "accion": "comentario"
+  },
+  "ADOLECER_CARECER": {
+   "accion": "comentario"
+  },
+  "AFORO": {
+   "accion": "comentario"
+  },
+  "ARANA": {
+   "accion": "comentario"
+  },
+  "COMPRAR_GASTAR": {
+   "accion": "comentario"
+  },
+  "ENSENAR": {
+   "accion": "comentario"
+  },
+  "EN_TANTO": {
+   "accion": "comentario"
+  },
+  "MB": {
+   "accion": "comentario"
+  },
+  "MONTANA": {
+   "accion": "comentario"
+  },
+  "MONTANERO": {
+   "accion": "comentario"
+  },
+  "MONTANISMO": {
+   "accion": "comentario"
+  },
+  "MONTANISTA": {
+   "accion": "comentario"
+  },
+  "PANO": {
+   "accion": "comentario"
+  },
+  "PESTANA": {
+   "accion": "comentario"
+  },
+  "PINA": {
+   "accion": "comentario"
+  },
+  "ADEMAS": {
+   "accion": "comentario"
+  },
+  "AMEN": {
+   "accion": "comentario"
+  },
+  "AMPLIA": {
+   "accion": "comentario"
+  },
+  "ANIMO": {
+   "accion": "comentario"
+  },
+  "AUN": {
+   "accion": "comentario"
+  },
+  "AUN2": {
+   "accion": "comentario"
+  },
+  "CELEBRE": {
+   "accion": "comentario"
+  },
+  "CIRCULO": {
+   "accion": "comentario"
+  },
+  "COLERA": {
+   "accion": "comentario"
+  },
+  "COMO": {
+   "accion": "comentario"
+  },
+  "COMO_COMPARATIVO": {
+   "accion": "comentario"
+  },
+  "CONTINUA": {
+   "accion": "comentario"
+  },
+  "CUAL_CON_TILDE": {
+   "accion": "comentario"
+  },
+  "CUAL_SIN_TILDE": {
+   "accion": "comentario"
+  },
+  "DANES": {
+   "accion": "comentario"
+  },
+  "DEPOSITO": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_00": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_01": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_02": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_03": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_04": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_05": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_06": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_CONDICIONAL": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_OTHERS": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_SPECIAL": {
+   "accion": "comentario"
+  },
+  "DIACRITICS_VERB_N_ADJ": {
+   "accion": "comentario"
+  },
+  "EL_NO_TILDE": {
+   "accion": "comentario"
+  },
+  "EMPECE": {
+   "accion": "comentario"
+  },
+  "ESTAS_NO_TILDE": {
+   "accion": "comentario"
+  },
+  "ESTAS_TILDE": {
+   "accion": "comentario"
+  },
+  "ESTAS_TILDE2": {
+   "accion": "comentario"
+  },
+  "ESTA_TILDE": {
+   "accion": "comentario"
+  },
+  "ESTE_TILDE": {
+   "accion": "comentario"
+  },
+  "EXCLAMATIVOS_TILDE": {
+   "accion": "comentario"
+  },
+  "FALTA_ELEMENTO_ENTRE_VERBOS": {
+   "accion": "comentario"
+  },
+  "FRIO": {
+   "accion": "comentario"
+  },
+  "FUTURO_SUBJ_IND": {
+   "accion": "comentario"
+  },
+  "GRAFICO": {
+   "accion": "comentario"
+  },
+  "HACIA_NO_TILDE": {
+   "accion": "comentario"
+  },
+  "HACIA_TILDE": {
+   "accion": "comentario"
+  },
+  "INGLES": {
+   "accion": "comentario"
+  },
+  "INTERROGATIVAS_INDIRECTAS": {
+   "accion": "comentario"
+  },
+  "INTERROGATIVOS_CON_TILDE_OS": {
+   "accion": "comentario"
+  },
+  "INTIMA": {
+   "accion": "comentario"
+  },
+  "IRA_TILDE": {
+   "accion": "comentario"
+  },
+  "LA_MATRICULA": {
+   "accion": "comentario"
+  },
+  "LEGITIMA": {
+   "accion": "comentario"
+  },
+  "LIDERES": {
+   "accion": "comentario"
+  },
+  "LIO": {
+   "accion": "comentario"
+  },
+  "LIQUIDA": {
+   "accion": "comentario"
+  },
+  "MANDELA": {
+   "accion": "comentario"
+  },
+  "MARQUES": {
+   "accion": "comentario"
+  },
+  "MAS": {
+   "accion": "comentario"
+  },
+  "MI_SIN_TILDE": {
+   "accion": "comentario"
+  },
+  "MI_TILDE": {
+   "accion": "comentario"
+  },
+  "NUMERO": {
+   "accion": "comentario"
+  },
+  "ORDENES": {
+   "accion": "comentario"
+  },
+  "PAGINA": {
+   "accion": "comentario"
+  },
+  "PARIS": {
+   "accion": "comentario"
+  },
+  "PASO": {
+   "accion": "comentario"
+  },
+  "PIO": {
+   "accion": "comentario"
+  },
+  "PRACTICA": {
+   "accion": "comentario"
+  },
+  "PROMEDIO": {
+   "accion": "comentario"
+  },
+  "PRORROGA": {
+   "accion": "comentario"
+  },
+  "PUBLICO": {
+   "accion": "comentario"
+  },
+  "QUE_SIN_TILDE": {
+   "accion": "comentario"
+  },
+  "QUE_TAL": {
+   "accion": "comentario"
+  },
+  "QUE_TILDE1": {
+   "accion": "comentario"
+  },
+  "QUIEN": {
+   "accion": "comentario"
+  },
+  "QUIEN_TILDE": {
+   "accion": "comentario"
+  },
+  "RELATIVOS_SIN_TILDE": {
+   "accion": "comentario"
+  },
+  "REPUBLICA": {
+   "accion": "comentario"
+  },
+  "RIO": {
+   "accion": "comentario"
+  },
+  "SABIA": {
+   "accion": "comentario"
+  },
+  "SALIO": {
+   "accion": "comentario"
+  },
+  "SE": {
+   "accion": "comentario"
+  },
+  "SERA": {
+   "accion": "comentario"
+  },
+  "SERIA": {
+   "accion": "comentario"
+  },
+  "SERIAN": {
+   "accion": "comentario"
+  },
+  "SE_A": {
+   "accion": "comentario"
+  },
+  "SE_CREO": {
+   "accion": "comentario"
+  },
+  "SE_FIE": {
+   "accion": "comentario"
+  },
+  "SI": {
+   "accion": "comentario"
+  },
+  "SI_AFIRMACION": {
+   "accion": "comentario"
+  },
+  "SI_AFIRMACION2": {
+   "accion": "comentario"
+  },
+  "SOLICITO_NO_TILDE": {
+   "accion": "comentario"
+  },
+  "SUBJUNTIVO_FUTURO": {
+   "accion": "comentario"
+  },
+  "SUBJUNTIVO_INCORRECTO": {
+   "accion": "comentario"
+  },
+  "SUBJUNTIVO_PASADO": {
+   "accion": "comentario"
+  },
+  "TENIA": {
+   "accion": "comentario"
+  },
+  "TERMINO": {
+   "accion": "comentario"
+  },
+  "TE_TILDE": {
+   "accion": "comentario"
+  },
+  "TE_TILDE2": {
+   "accion": "comentario"
+  },
+  "TOCARIA": {
+   "accion": "comentario"
+  },
+  "TU_SIN_TILDE": {
+   "accion": "comentario"
+  },
+  "TU_TILDE": {
+   "accion": "comentario"
+  },
+  "ULTIMA": {
+   "accion": "comentario"
+  },
+  "ULTIMO": {
+   "accion": "comentario"
+  },
+  "UNUSUAL_WITHOUT_ACCENT": {
+   "accion": "comentario"
+  },
+  "VARIA": {
+   "accion": "comentario"
+  },
+  "VENIA": {
+   "accion": "comentario"
+  },
+  "VIVIDAMENTE": {
+   "accion": "comentario"
+  },
+  "MYDIA00": {
+   "accion": "comentario"
+  },
+  "MYDIA01": {
+   "accion": "comentario"
+  },
+  "MYDIA02": {
+   "accion": "comentario"
+  },
+  "MYDIA03": {
+   "accion": "comentario"
+  },
+  "MYDIA04": {
+   "accion": "comentario"
+  },
+  "MYDIA05": {
+   "accion": "comentario"
+  },
+  "BASTANTES": {
+   "accion": "comentario"
+  },
+  "CONCORDANCIA_BUEN": {
+   "accion": "comentario"
+  },
+  "CONCORDANCIA_GRAN": {
+   "accion": "comentario"
+  },
+  "CONCORDANCIA_PRONOMBRE": {
+   "accion": "comentario"
+  },
+  "DADO_A_QUE": {
+   "accion": "comentario"
+  },
+  "DEQUEISMO": {
+   "accion": "comentario"
+  },
+  "DETRAS_PX": {
+   "accion": "comentario"
+  },
+  "DE_GRATIS": {
+   "accion": "comentario"
+  },
+  "DOS_VERBOS_MODALES": {
+   "accion": "comentario"
+  },
+  "EN_BASE_A": {
+   "accion": "comentario"
+  },
+  "EN_BASE_AL": {
+   "accion": "comentario"
+  },
+  "GROSSO_MODO": {
+   "accion": "comentario"
+  },
+  "HABER_GERUNDIO": {
+   "accion": "comentario"
+  },
+  "HAN_HABIDO": {
+   "accion": "comentario"
+  },
+  "ID_HUBO_HUBIERON": {
+   "accion": "comentario"
+  },
+  "LAS_PASO": {
+   "accion": "comentario"
+  },
+  "LEISMO": {
+   "accion": "comentario"
+  },
+  "LOISMO_LAISMO": {
+   "accion": "comentario"
+  },
+  "MALO_AMIGO_MAL_AMIGO": {
+   "accion": "comentario"
+  },
+  "MUY_GRAVISIMO": {
+   "accion": "comentario"
+  },
+  "MUY_MUCHO": {
+   "accion": "comentario"
+  },
+  "NO_IMPERATIVO": {
+   "accion": "comentario"
+  },
+  "PARA_QUE_IND": {
+   "accion": "comentario"
+  },
+  "PARTICIPIO_MS": {
+   "accion": "comentario"
+  },
+  "PERMITIR_QUE_A": {
+   "accion": "comentario"
+  },
+  "PODER_HABER": {
+   "accion": "comentario"
+  },
+  "PORQUE": {
+   "accion": "comentario"
+  },
+  "PP_SE": {
+   "accion": "comentario"
+  },
+  "PREP_VERB": {
+   "accion": "comentario"
+  },
+  "QUEISMO": {
+   "accion": "comentario"
+  },
+  "SINO_SI_NO": {
+   "accion": "comentario"
+  },
+  "SIN_ENCAMBIO": {
+   "accion": "comentario"
+  },
+  "SI_QUIERA": {
+   "accion": "comentario"
+  },
+  "SURGIR_EFECTO": {
+   "accion": "comentario"
+  },
+  "TE_HAY": {
+   "accion": "comentario"
+  },
+  "VERBO_MODAL_INFINITIVO": {
+   "accion": "comentario"
+  },
+  "Y_E_O_U": {
+   "accion": "comentario"
+  },
+  "AFRENTAR_DIFICULTADES": {
+   "accion": "comentario"
+  },
+  "ALTO_CARGO": {
+   "accion": "comentario"
+  },
+  "AL_IGUAL_QUE": {
+   "accion": "comentario"
+  },
+  "A_CONTRAPIE": {
+   "accion": "comentario"
+  },
+  "A_PUNTO_DE": {
+   "accion": "comentario"
+  },
+  "CONTRACORRIENTE": {
+   "accion": "comentario"
+  },
+  "CONTRA_MAS": {
+   "accion": "comentario"
+  },
+  "CUOTA_COTA": {
+   "accion": "comentario"
+  },
+  "DEJA_VU": {
+   "accion": "comentario"
+  },
+  "DESTORNILLAR_RISA": {
+   "accion": "comentario"
+  },
+  "DHONDT": {
+   "accion": "comentario"
+  },
+  "ENMEDIO": {
+   "accion": "comentario"
+  },
+  "EN_LA_MEDIDA_EN_QUE": {
+   "accion": "comentario"
+  },
+  "EN_RELACION_A": {
+   "accion": "comentario"
+  },
+  "EN_RELACION_AL": {
+   "accion": "comentario"
+  },
+  "EXCESO_DE_AFORO": {
+   "accion": "comentario"
+  },
+  "HACE_UN_MES_ATRAS": {
+   "accion": "comentario"
+  },
+  "HOLA_COMO_ESTAS": {
+   "accion": "comentario"
+  },
+  "HOLA_QUE_TAL": {
+   "accion": "comentario"
+  },
+  "LITROS_POR_METRO": {
+   "accion": "comentario"
+  },
+  "LOOR": {
+   "accion": "comentario"
+  },
+  "MENAGE_A_TROIS": {
+   "accion": "comentario"
+  },
+  "MOTO_GP": {
+   "accion": "comentario"
+  },
+  "OBEDIENCIA_DEBIDA": {
+   "accion": "comentario"
+  },
+  "PEARL_HARBOR": {
+   "accion": "comentario"
+  },
+  "PLASMA_CONVALECIENTE": {
+   "accion": "comentario"
+  },
+  "PODER_VOSEO": {
+   "accion": "comentario"
+  },
+  "POR_TAL_DE": {
+   "accion": "comentario"
+  },
+  "PRET_A_PORTER": {
+   "accion": "comentario"
+  },
+  "RELACIONADO_A": {
+   "accion": "comentario"
+  },
+  "RESPUESTO": {
+   "accion": "comentario"
+  },
+  "ROMPIDO_ROTO": {
+   "accion": "comentario"
+  },
+  "SAO_PAULO": {
+   "accion": "comentario"
+  },
+  "SIN_ECUANIME": {
+   "accion": "comentario"
+  },
+  "TAL_ES_ASI": {
+   "accion": "comentario"
+  },
+  "TIRA_AFLOJA": {
+   "accion": "comentario"
+  },
+  "VALLA_VAYA": {
+   "accion": "comentario"
+  },
+  "VOSEO": {
+   "accion": "comentario"
+  },
+  "ES_COMPOUNDS": {
+   "accion": "comentario"
+  },
+  "REP_ANTES": {
+   "accion": "comentario"
+  },
+  "REP_COMPROBAR": {
+   "accion": "comentario"
+  },
+  "REP_CREAR": {
+   "accion": "comentario"
+  },
+  "REP_CREER": {
+   "accion": "comentario"
+  },
+  "REP_DESPUES": {
+   "accion": "comentario"
+  },
+  "REP_IMPORTANTE": {
+   "accion": "comentario"
+  },
+  "REP_LUGAR": {
+   "accion": "comentario"
+  },
+  "REP_PENSAR": {
+   "accion": "comentario"
+  },
+  "REP_POR_LO_TANTO": {
+   "accion": "comentario"
+  },
+  "REP_REVISAR": {
+   "accion": "comentario"
+  },
+  "REP_USO": {
+   "accion": "comentario"
+  },
+  "REP_VERIFICAR": {
+   "accion": "comentario"
+  },
+  "REP_YA_QUE": {
+   "accion": "comentario"
+  },
+  "SPANISH_WORD_REPEAT_RULE": {
+   "accion": "comentario"
+  },
+  "ACES_HACES": {
+   "accion": "comentario"
+  },
+  "ACE_HACE": {
+   "accion": "comentario"
+  },
+  "AGUSTO": {
+   "accion": "comentario"
+  },
+  "AH_INF": {
+   "accion": "comentario"
+  },
+  "ALREDEDOR": {
+   "accion": "comentario"
+  },
+  "AN_PARTICIPIO": {
+   "accion": "comentario"
+  },
+  "APARTE": {
+   "accion": "comentario"
+  },
+  "APARTES": {
+   "accion": "comentario"
+  },
+  "APOSTROFO_ACENTO": {
+   "accion": "comentario"
+  },
+  "ARTICULO_EN_TOPONIMOS": {
+   "accion": "comentario"
+  },
+  "AUTO_NO_SEPARADO": {
+   "accion": "comentario"
+  },
+  "AVER_A_VER": {
+   "accion": "comentario"
+  },
+  "AY_HAY": {
+   "accion": "comentario"
+  },
+  "A_PARTICIPIO": {
+   "accion": "comentario"
+  },
+  "BIEN_VENIDO": {
+   "accion": "comentario"
+  },
+  "CABA": {
+   "accion": "comentario"
+  },
+  "CASETE": {
+   "accion": "comentario"
+  },
+  "CLICK_CLIC": {
+   "accion": "comentario"
+  },
+  "CONTRACCIONES": {
+   "accion": "comentario"
+  },
+  "CON_GUION": {
+   "accion": "comentario"
+  },
+  "CURRICULUM": {
+   "accion": "comentario"
+  },
+  "DAR_ABASTO": {
+   "accion": "comentario"
+  },
+  "DAR_A_LUGAR": {
+   "accion": "comentario"
+  },
+  "DEMAS": {
+   "accion": "comentario"
+  },
+  "DESHECHO_DESECHO": {
+   "accion": "comentario"
+  },
+  "D_ELA": {
+   "accion": "comentario"
+  },
+  "ECHO_HECHO": {
+   "accion": "comentario"
+  },
+  "ENVIO_ACENTO": {
+   "accion": "comentario"
+  },
+  "EN_TORNO": {
+   "accion": "comentario"
+  },
+  "EXPRIMER": {
+   "accion": "comentario"
+  },
+  "EX_ALTO_CARGO": {
+   "accion": "comentario"
+  },
+  "E_PARTICIPIO": {
+   "accion": "comentario"
+  },
+  "FITOZOOSANITARIO": {
+   "accion": "comentario"
+  },
+  "HABER_AVER": {
+   "accion": "comentario"
+  },
+  "HAIGA": {
+   "accion": "comentario"
+  },
+  "HALLA_HAYA": {
+   "accion": "comentario"
+  },
+  "HAYA_HALLA": {
+   "accion": "comentario"
+  },
+  "HAZ_HAS": {
+   "accion": "comentario"
+  },
+  "HECHO_ECHO": {
+   "accion": "comentario"
+  },
+  "HIPER": {
+   "accion": "comentario"
+  },
+  "INDOCHINA": {
+   "accion": "comentario"
+  },
+  "INFINITIVO_LA": {
+   "accion": "comentario"
+  },
+  "LLEVAR_ACABO": {
+   "accion": "comentario"
+  },
+  "NO_SEPARADO": {
+   "accion": "comentario"
+  },
+  "NUMBERS_IN_WORDS": {
+   "accion": "comentario"
+  },
+  "ONOMATOPEYAS": {
+   "accion": "comentario"
+  },
+  "PLURAL_SEPARADO": {
+   "accion": "comentario"
+  },
+  "PREFIJOS_JUNTOS_EN_DICCIONARIO": {
+   "accion": "comentario"
+  },
+  "PREFIJO_CUASI": {
+   "accion": "comentario"
+  },
+  "PREFIJO_POST": {
+   "accion": "comentario"
+  },
+  "PRON_HABER_PARTICIPIO": {
+   "accion": "comentario"
+  },
+  "PUNTO_LETRA": {
+   "accion": "comentario"
+  },
+  "ROMAN_NUMERALS_CHECK": {
+   "accion": "comentario"
+  },
+  "R_RR": {
+   "accion": "comentario"
+  },
+  "SEPARADO": {
+   "accion": "comentario"
+  },
+  "SE_HALLA_SE_HAYA": {
+   "accion": "comentario"
+  },
+  "SE_HALLA_SE_HAYA_PARTICIPIO": {
+   "accion": "comentario"
+  },
+  "SHAMPOO_CHAMPU": {
+   "accion": "comentario"
+  },
+  "SIGLAS": {
+   "accion": "comentario"
+  },
+  "SINGLE_CHARACTER": {
+   "accion": "comentario"
+  },
+  "SOBRETODO": {
+   "accion": "comentario"
+  },
+  "SUGERENCIAS_ANTE": {
+   "accion": "comentario"
+  },
+  "SUPER": {
+   "accion": "comentario"
+  },
+  "TIK_TOK": {
+   "accion": "comentario"
+  },
+  "TOMAS": {
+   "accion": "comentario"
+  },
+  "TV": {
+   "accion": "comentario"
+  },
+  "UDS_VDS": {
+   "accion": "comentario"
+  },
+  "USO_HUSO": {
+   "accion": "comentario"
+  },
+  "VOY_HA_INF": {
+   "accion": "comentario"
+  },
+  "VOY_INF": {
+   "accion": "comentario"
+  },
+  "YOGURT_YOGUR": {
+   "accion": "comentario"
+  },
+  "ES_MULTITOKEN_SPELLING_FOUR": {
+   "accion": "comentario"
+  },
+  "ES_MULTITOKEN_SPELLING_HYPHEN": {
+   "accion": "comentario"
+  },
+  "ES_MULTITOKEN_SPELLING_THREE": {
+   "accion": "comentario"
+  },
+  "ES_MULTITOKEN_SPELLING_TWO": {
+   "accion": "comentario"
+  },
+  "ASI": {
+   "accion": "comentario"
+  },
+  "COMPLEJIZAR": {
+   "accion": "comentario"
+  },
+  "MAS_BUENA": {
+   "accion": "comentario"
+  },
+  "MAS_MALA": {
+   "accion": "comentario"
+  },
+  "MEXICO": {
+   "accion": "comentario"
+  },
+  "NADIE": {
+   "accion": "comentario"
+  },
+  "PA_PARA": {
+   "accion": "comentario"
+  },
+  "PER_CAPITA": {
+   "accion": "comentario"
+  },
+  "DEPENDER_DE": {
+   "accion": "comentario"
+  },
+  "DESCONFIAR_DE": {
+   "accion": "comentario"
+  },
+  "ENFRENTARSE_ANTE": {
+   "accion": "comentario"
+  },
+  "EQUIVALENTE_A": {
+   "accion": "comentario"
+  },
+  "INSISTIR_DE": {
+   "accion": "comentario"
+  },
+  "BARBRA_STREISAND": {
+   "accion": "comentario"
+  },
+  "JANE_AUSTEN": {
+   "accion": "comentario"
+  },
+  "JANE_FONDA": {
+   "accion": "comentario"
+  },
+  "KATHARINE_HEPBURN": {
+   "accion": "comentario"
+  },
+  "LIBREOFFICE": {
+   "accion": "comentario"
+  },
+  "NUNEZ_FEIJOO": {
+   "accion": "comentario"
+  },
+  "PERSONAJES_FAMOSOS": {
+   "accion": "comentario"
+  },
+  "ANOS_SIN_PUNTO": {
+   "accion": "comentario"
+  },
+  "APOSTROFO_ANO": {
+   "accion": "comentario"
+  },
+  "COMA_SUJETO_PREDICADO": {
+   "accion": "comentario"
+  },
+  "COMA_Y_PUNTO": {
+   "accion": "comentario"
+  },
+  "COMMA_ADVERB": {
+   "accion": "comentario"
+  },
+  "COMMA_MARCADOR_DISCURSIVO": {
+   "accion": "comentario"
+  },
+  "COMMA_PERO": {
+   "accion": "comentario"
+  },
+  "COMMA_REPETITION": {
+   "accion": "comentario"
+  },
+  "COMMA_SINO": {
+   "accion": "comentario"
+  },
+  "COMMA_SINO2": {
+   "accion": "comentario"
+  },
+  "ES_UNPAIRED_BRACKETS": {
+   "accion": "comentario"
+  },
+  "MISSING_COMMA": {
+   "accion": "comentario"
+  },
+  "MISSING_POINT": {
+   "accion": "comentario"
+  },
+  "MUCHO_NF": {
+   "accion": "comentario"
+  },
+  "POR_CIERTO": {
+   "accion": "comentario"
+  },
+  "PUESTO_QUE": {
+   "accion": "comentario"
+  },
+  "PUES_COMAS": {
+   "accion": "comentario"
+  },
+  "YA_QUE": {
+   "accion": "comentario"
+  },
+  "ETCETERA": {
+   "accion": "comentario"
+  },
+  "OROGRAFIA_DEL_TERRENO": {
+   "accion": "comentario"
+  },
+  "ES_NO_ES": {
+   "accion": "comentario"
+  },
+  "PHRASE_REPETITION": {
+   "accion": "comentario"
+  },
+  "QUE_QUE": {
+   "accion": "comentario"
+  },
+  "REPETEAD_ELEMENTS": {
+   "accion": "comentario"
+  },
+  "ES_REPEATEDWORDS": {
+   "accion": "comentario"
+  },
+  "SPANISH_WORD_REPEAT_BEGINNING_RULE": {
+   "accion": "comentario"
+  },
+  "ANY20011_2011": {
+   "accion": "comentario"
+  },
+  "DATE_NEW_YEAR": {
+   "accion": "comentario"
+  },
+  "ES_DATE_WEEKDAY": {
+   "accion": "comentario"
+  },
+  "ES_DATE_WEEKDAY_CURRENTYEAR": {
+   "accion": "comentario"
+  },
+  "INVIERNO_DDDDD": {
+   "accion": "comentario"
+  },
+  "NUMBER_DAYS_MONTH": {
+   "accion": "comentario"
+  },
+  "TOO_LONG_SENTENCE": {
+   "accion": "comentario"
+  },
+  "ABREVIATURA_NUMERO": {
+   "accion": "comentario"
+  },
+  "ABREVIATURA_PAGINA": {
+   "accion": "comentario"
+  },
+  "ABREVIATURA_SIGLO": {
+   "accion": "comentario"
+  },
+  "ABREVIATURA_TELEFONO": {
+   "accion": "comentario"
+  },
+  "ABREV_HORA": {
+   "accion": "comentario"
+  },
+  "ABREV_ORDINALES": {
+   "accion": "comentario"
+  },
+  "ARROWS": {
+   "accion": "comentario"
+  },
+  "CAPITALIZATION_AFTER_QUESTION_MARK": {
+   "accion": "comentario"
+  },
+  "COMILLAS_APOSTROFO": {
+   "accion": "comentario"
+  },
+  "CUATRO_PUNTOS": {
+   "accion": "comentario"
+  },
+  "DECADAS_1920": {
+   "accion": "comentario"
+  },
+  "DEGREE_CHAR": {
+   "accion": "comentario"
+  },
+  "DOBLE_ESPACIO": {
+   "accion": "comentario"
+  },
+  "ES_INITIAL_QUESTION_MARK": {
+   "accion": "comentario"
+  },
+  "ES_QUESTION_MARK": {
+   "accion": "comentario"
+  },
+  "ORDINAL_CHAR": {
+   "accion": "comentario"
+  },
+  "PUNTO_EN_ABREVIATURAS": {
+   "accion": "comentario"
+  },
+  "P_EJ": {
+   "accion": "comentario"
+  },
+  "SPACE_UNITIES": {
+   "accion": "comentario"
+  },
+  "SUPERINDEX": {
+   "accion": "comentario"
+  },
+  "WRONG_DASH": {
+   "accion": "comentario"
+  },
+  "ES_SIMPLE_REPLACE_SIMPLE": {
+   "accion": "comentario"
+  },
+  "ES_SIMPLE_REPLACE_VERBS": {
+   "accion": "comentario"
+  },
+  "MORFOLOGIK_RULE_ES": {
+   "accion": "comentario"
+  }
+ },
+ "criterios": {
+  "ortografia_solo_tilde": {
+   "accion": "cambio",
+   "nota": "Error ortográfico cuya primera sugerencia solo agrega una tilde a una palabra en minúsculas (p. ej., investigacion -> investigación)."
+  }
+ },
+ "categorias": {},
+ "paquetes": {
+  "APA7": {
+   "activo": true
+  },
+  "RAE": {
+   "activo": true
+  },
+  "FUNDEU": {
+   "activo": false
+  },
+  "RE-ESTILO": {
+   "activo": true
+  },
+  "RE-FORMATO": {
+   "activo": true
+  }
+ },
+ "zonas": {
+  "referencia_lt": "omitir"
+ },
+ "_catalogo": "LanguageTool 6.6 (579 reglas; 32 apagadas no incluidas)"
+}

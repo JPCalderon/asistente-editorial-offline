@@ -1,0 +1,45 @@
+{
+ "descripcion": "Diccionario general incluido con el programa (solo lectura). Cada entrada afecta SOLO a las reglas que declara.",
+ "entradas": [
+  {
+   "id": "g001",
+   "forma": "et al.",
+   "tipo": "no_alertar",
+   "reglas": [
+    "MORFOLOGIK_RULE_ES",
+    "UPPERCASE_SENTENCE_START"
+   ],
+   "nota": "Abreviatura latina de las citas (RAE.ET_AL): evita falsos positivos de LanguageTool. La forma correcta la controla APA7.CITAS.ET_AL_FORMA."
+  },
+  {
+   "id": "g002",
+   "forma": "et. al.",
+   "tipo": "no_alertar",
+   "reglas": [
+    "MORFOLOGIK_RULE_ES",
+    "UPPERCASE_SENTENCE_START"
+   ],
+   "nota": "Abreviatura latina de las citas (RAE.ET_AL): evita falsos positivos de LanguageTool. La forma correcta la controla APA7.CITAS.ET_AL_FORMA."
+  },
+  {
+   "id": "g003",
+   "forma": "et.al.",
+   "tipo": "no_alertar",
+   "reglas": [
+    "MORFOLOGIK_RULE_ES",
+    "UPPERCASE_SENTENCE_START"
+   ],
+   "nota": "Abreviatura latina de las citas (RAE.ET_AL): evita falsos positivos de LanguageTool. La forma correcta la controla APA7.CITAS.ET_AL_FORMA."
+  },
+  {
+   "id": "g004",
+   "forma": "et al",
+   "tipo": "no_alertar",
+   "reglas": [
+    "MORFOLOGIK_RULE_ES",
+    "UPPERCASE_SENTENCE_START"
+   ],
+   "nota": "Abreviatura latina de las citas (RAE.ET_AL): evita falsos positivos de LanguageTool. La forma correcta la controla APA7.CITAS.ET_AL_FORMA."
+  }
+ ]
+}

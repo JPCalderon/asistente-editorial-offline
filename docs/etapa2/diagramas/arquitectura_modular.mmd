@@ -1,0 +1,32 @@
+%% Arquitectura modular propuesta (etapa 2)
+flowchart TB
+  subgraph NUCLEO["Núcleo común (código)"]
+    DM["Modelo documental<br/>párrafos, runs, estilos resueltos,<br/>tipo de elemento, zonas protegidas"]
+    ME["Motor de comprobaciones<br/>ejecuta reglas de cualquier paquete"]
+    FN["Funciones registradas<br/>citas↔referencias, formato,<br/>estructura, LanguageTool"]
+    CF["Conflictos y duplicados"]
+    PO["Política de resolución<br/>cambio · comentario · alerta · ignorar"]
+    SA["Salidas<br/>.docx con cambios y comentarios,<br/>informes detallados y agregados"]
+    GD["Gestión documental<br/>expedientes, versiones, huellas"]
+  end
+  subgraph DATOS["Configuración (datos, sin código)"]
+    PK["Paquetes: LT-ES, APA7, RAE,<br/>FUNDEU, RE-ESTILO, RE-FORMATO"]
+    DI["Diccionarios y excepciones"]
+    PF["Perfiles de formato"]
+    PE["Perfil editorial<br/>(combina todo lo anterior)"]
+  end
+  subgraph HERR["Herramientas"]
+    CV["Comparación de versiones<br/>→ reglas candidatas"]
+    EV["Evaluación de calidad<br/>corpus, indicadores"]
+  end
+  LT["LanguageTool 6.6<br/>(proceso aislado, 127.0.0.1)"]
+  GD --> DM --> ME
+  PE --> ME
+  PK --> ME
+  DI --> ME
+  PF --> FN
+  ME --> FN
+  FN <--> LT
+  ME --> CF --> PO --> SA --> GD
+  DM --> CV --> PK
+  SA --> EV

@@ -1,0 +1,65 @@
+{
+ "id": "RE-FORMATO",
+ "nombre": "Normas de formato de Revista de Ejemplo",
+ "version": "1.0.0",
+ "fuente": "Normas para autores FICTICIAS (docs/plantilla/NORMAS_FICTICIAS_PLANTILLA.md). Lo que las normas no definen queda en null (sin definir) y no se verifica.",
+ "pagina": {
+  "tamano": "A4",
+  "margenes_cm": 2.5
+ },
+ "elementos": {
+  "cuerpo": {
+   "fuente": "Arial",
+   "tamano": 11,
+   "alineacion": "izquierda",
+   "interlineado": 1.5,
+   "sangria_primera_cm": 1.25,
+   "espacio_antes_pt": 0,
+   "espacio_despues_pt": 0
+  },
+  "titulo": {
+   "fuente": "Arial",
+   "tamano": 14,
+   "alineacion": "centro",
+   "negrita": true
+  },
+  "encabezado1": {
+   "fuente": "Arial",
+   "tamano": 11,
+   "alineacion": "izquierda",
+   "negrita": true
+  },
+  "encabezado2": {
+   "fuente": "Arial",
+   "tamano": 11,
+   "alineacion": "izquierda",
+   "cursiva": true
+  },
+  "referencia": {
+   "fuente": "Arial",
+   "tamano": 11,
+   "sangria_primera_cm": -1.25
+  },
+  "cita_bloque": {
+   "sangria_izquierda_cm": null,
+   "fuente": null,
+   "tamano": null,
+   "interlineado": null
+  }
+ },
+ "texto": {
+  "extension_palabras": [
+   4000,
+   7000
+  ],
+  "resumen_palabras": [
+   100,
+   250
+  ],
+  "palabras_clave_max": 6
+ },
+ "evitar": {
+  "subrayado": true,
+  "mayusculas": true
+ }
+}

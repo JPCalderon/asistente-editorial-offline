@@ -1,0 +1,176 @@
+# Pruebas y paquetes portables (D-048: uso mínimo de GitHub Actions).
+# - En cada PR y en main: SOLO las pruebas automáticas, en Linux (más barato).
+#   Los cambios que solo tocan documentación no corren nada.
+# - El paquete de Windows se arma y se prueba solo al publicar:
+#   * ejecución manual («Run workflow»): con «version» publica en Releases;
+#     con «version» vacía solo arma y prueba (el .zip queda 1 día en Artifacts);
+#   * o al subir una etiqueta vX.Y.Z.
+# Solo se usan documentos y textos ficticios.
+name: Paquetes
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths-ignore: ["docs/**", "**/*.md"]
+  pull_request:
+    branches: [main]
+    paths-ignore: ["docs/**", "**/*.md"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versión a publicar en Releases (p. ej. v0.1.0). Vacío: solo arma y prueba."
+        required: false
+        default: ""
+      commit:
+        description: "Commit al que apunta la etiqueta (vacío: el que se arma)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+env:
+  PYTHONIOENCODING: utf-8
+
+jobs:
+  pruebas:
+    name: pruebas (linux)
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Dependencias de desarrollo
+        run: python -m pip install -r requirements.txt
+      - name: Pruebas automáticas (sin LanguageTool, las que lo necesitan se omiten)
+        run: python -m pytest pruebas/ -q
+
+  paquete:
+    name: ${{ matrix.plataforma }}
+    # Solo al publicar o a pedido: es lo que más minutos y espacio consume.
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
+    runs-on: ${{ matrix.so }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # Etapa de pruebas: solo Windows, para iterar más rápido (D-033).
+        # Para volver a armar las demás plataformas, descomentar sus líneas.
+        include:
+          - { so: windows-latest, plataforma: windows-x64, probar: true }
+          # - { so: macos-latest,   plataforma: mac-arm64,   probar: true }
+          # - { so: ubuntu-latest,  plataforma: linux-x64,   probar: true }
+          # - { so: ubuntu-latest,  plataforma: mac-x64,     probar: false }
+          # - { so: ubuntu-latest,  plataforma: linux-arm64, probar: false }
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Dependencias de desarrollo
+        run: python -m pip install -r requirements.txt
+
+      - name: Pruebas automáticas
+        if: matrix.probar
+        run: python -m pytest pruebas/ -q
+
+      - name: Caché de descargas verificadas
+        uses: actions/cache@v4
+        with:
+          path: componentes/descargas
+          key: descargas-${{ matrix.plataforma }}-${{ hashFiles('nucleo/componentes.json', 'nucleo/requirements.lock') }}
+
+      - name: Descargar y verificar componentes
+        run: python nucleo/preparar.py --solo-descargar --plataforma ${{ matrix.plataforma }}
+
+      - name: Armar paquete
+        run: python nucleo/empaquetar.py --plataforma ${{ matrix.plataforma }}
+
+      - name: Probar el paquete (Windows)
+        if: matrix.probar && runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          Expand-Archive dist/asistente-editorial-windows-x64.zip -DestinationPath $env:RUNNER_TEMP/prueba
+          cd $env:RUNNER_TEMP/prueba/asistente-editorial-windows-x64
+          .\componentes\python\python\python.exe nucleo\prueba_aislamiento.py
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      # Camino de desarrollo (D-041): la copia del repositorio usa los componentes
+      # del paquete ya descomprimido, sin volver a descargarlos.
+      - name: Probar desde la copia del repositorio (Windows)
+        if: matrix.probar && runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $env:EA_COMPONENTES = "$env:RUNNER_TEMP\prueba\asistente-editorial-windows-x64\componentes"
+          $env:EA_DATOS = "$env:RUNNER_TEMP\datos-desarrollo"
+          cmd /c nucleo\desarrollo.bat iniciar
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          $url = (Get-Content "$env:EA_DATOS\ejecucion\procesos.json" | ConvertFrom-Json).procesos.app.url
+          $e = Invoke-RestMethod "$url/api/estado"
+          if (-not $e.languagetool.activo) { throw "LanguageTool no responde" }
+          if ($e.datos -ne $env:EA_DATOS) { throw "Datos fuera de lugar: $($e.datos)" }
+          if (-not (Test-Path componentes.local)) { throw "No se guardó componentes.local" }
+          # Segunda vez sin la variable: debe encontrar la ruta guardada.
+          Remove-Item Env:EA_COMPONENTES
+          cmd /c nucleo\desarrollo.bat detener
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          Remove-Item componentes.local
+
+      - name: Probar el paquete (macOS / Linux)
+        if: matrix.probar && runner.os != 'Windows'
+        run: |
+          mkdir -p "$RUNNER_TEMP/prueba"
+          tar xzf dist/asistente-editorial-${{ matrix.plataforma }}.tar.gz -C "$RUNNER_TEMP/prueba"
+          cd "$RUNNER_TEMP/prueba/asistente-editorial-${{ matrix.plataforma }}"
+          ./componentes/python/python/bin/python3 nucleo/prueba_aislamiento.py
+
+      # El paquete comprimido alimenta Releases. Se guarda 1 día: lo que queda es la Release.
+      # macOS/Linux: el .tar.gz (conserva los permisos de ejecución). También alimenta Releases.
+      - name: Paquete para Releases
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ runner.os == 'Windows' && 'paquete' || 'asistente-editorial' }}-${{ matrix.plataforma }}
+          path: |
+            dist/*.zip
+            dist/*.tar.gz
+          retention-days: 1
+          compression-level: 0
+
+  publicar:
+    if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.version != '')
+    needs: paquete
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: descargado
+      - name: Reunir solo los paquetes comprimidos
+        run: |
+          mkdir -p dist
+          find descargado -maxdepth 2 -type f \( -name 'asistente-editorial-*.zip' -o -name 'asistente-editorial-*.tar.gz' \) -exec mv {} dist/ \;
+          ls -la dist
+      - name: Publicar en Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || inputs.version }}
+          OBJETIVO: ${{ inputs.commit || github.sha }}
+        run: |
+          case "$VERSION" in v[0-9]*) ;; *) echo "Versión no válida: $VERSION"; exit 1;; esac
+          NOTAS="Paquete portable del asistente editorial para Windows (funciona sin internet).
+
+          Descargá asistente-editorial-windows-x64.zip, extraelo con «Extraer todo» y ejecutá iniciar.bat
+          desde la carpeta extraída. Guía paso a paso: docs/GUIA_WINDOWS.md
+
+          Probado en Windows con la prueba de aislamiento (sin red). En esta etapa solo se publica Windows (D-033)."
+          if gh release view "$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$VERSION" dist/* --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$VERSION" dist/* --repo "$GITHUB_REPOSITORY" --target "$OBJETIVO" \
+              --title "Asistente editorial $VERSION" --notes "$NOTAS"
+          fi

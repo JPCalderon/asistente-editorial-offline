@@ -1,0 +1,120 @@
+{
+ "id": "RAE",
+ "nombre": "RAE: huecos de LanguageTool",
+ "version": "1.0.0",
+ "descripcion": "Normas de la RAE que LanguageTool 6.6 no cubre (prueba de cobertura del 27/11/2026).",
+ "licencia": "Datos del proyecto",
+ "compatible_con": ">=0.3.0",
+ "reglas": [
+  {
+   "id": "RAE.PORCENTAJE.ESPACIO",
+   "nombre": "Espacio antes de %",
+   "descripcion": "El signo % se separa de la cifra con un espacio (de no separación): «25 %».",
+   "deteccion": {
+    "tipo": "regex",
+    "patron": "\\d(?P<m>%)",
+    "sugerencia": " %"
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "El 25% de los encuestados"
+    ],
+    "correctos": [
+     "El 25 % de los encuestados",
+     "El 25 % de los encuestados"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "ortotipografia",
+   "riesgo": "bajo",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "RAE",
+    "titulo": "DPD, «símbolo»; RAE, ¿se escribe «10 %» o «10%»?",
+    "url": "https://www.rae.es/duda-linguistica/se-escribe-10-o-10",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "zonas": {
+    "aplica": [
+     "cuerpo",
+     "resumen",
+     "tabla",
+     "titulos"
+    ],
+    "excluye": [
+     "cita_textual",
+     "url",
+     "doi",
+     "correo"
+    ]
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "RAE.PREFIJOS.SOLDADO",
+   "nombre": "Prefijos unidos a la base",
+   "descripcion": "El prefijo se une sin guion a una base de una sola palabra («socioecológico»); con guion solo ante mayúscula o cifra («anti-OTAN», «sub-21»).",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "rae.prefijo_soldado",
+    "filtrar_zonas": true
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "un enfoque socio-ecológico",
+     "una postura anti-racista"
+    ],
+    "correctos": [
+     "un enfoque socioecológico",
+     "la campaña anti-OTAN",
+     "la selección sub-21"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "ortografia",
+   "riesgo": "medio",
+   "accion_predeterminada": "comentario",
+   "fuente": {
+    "tipo": "RAE",
+    "titulo": "Ortografía: la escritura de palabras con prefijos",
+    "url": "https://www.rae.es/ortograf%C3%ADa/la-escritura-de-palabras-con-prefijos",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "estado_validacion": "validada_pruebas"
+  },
+  {
+   "id": "RAE.NUMEROS.MILLARES",
+   "nombre": "Separador de millares",
+   "descripcion": "Los números de cuatro cifras van sin separador («1000»); desde cinco, con espacio («10 000»). Nunca punto. No se aplica a años, páginas ni números de normas.",
+   "deteccion": {
+    "tipo": "funcion",
+    "nombre": "rae.millares",
+    "filtrar_zonas": true
+   },
+   "ejemplos": {
+    "incorrectos": [
+     "Participaron 1.000 personas y 12.500 hogares."
+    ],
+    "correctos": [
+     "Participaron 1000 personas.",
+     "Según la Ley 26.150, la educación"
+    ]
+   },
+   "clase": "error_normativo",
+   "categoria": "ortotipografia",
+   "riesgo": "medio",
+   "accion_predeterminada": "alerta",
+   "fuente": {
+    "tipo": "RAE",
+    "titulo": "Ortografía: los números enteros y el separador de millares",
+    "url": "https://www.rae.es/ortograf%C3%ADa/los-n%C3%BAmeros-enteros-y-el-separador-de-millares",
+    "fecha_verificacion": "2026-11-27",
+    "verificada": true
+   },
+   "explicacion": "Queda como alerta: en citas de fuentes extranjeras el punto puede ser decimal.",
+   "estado_validacion": "validada_pruebas"
+  }
+ ]
+}

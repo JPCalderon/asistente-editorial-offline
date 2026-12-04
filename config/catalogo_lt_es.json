@@ -1,0 +1,5365 @@
+{
+ "motor": "LanguageTool",
+ "version": "6.6",
+ "idioma": "es",
+ "reglas": [
+  {
+   "id": "COMILLAS_TIPOGRAFICAS",
+   "descripcion": "Comillas tipográficas",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "categoria_nombre": "tipografía avanzada",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 12
+  },
+  {
+   "id": "GUION_LARGO",
+   "descripcion": "Guion largo",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "categoria_nombre": "tipografía avanzada",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "PUNTOS_SUSPENSIVOS",
+   "descripcion": "Carácter de puntos suspensivos",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "categoria_nombre": "tipografía avanzada",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AGREEMENT_ADJ_NOUN",
+   "descripcion": "Concordancias adjetivo y nombre",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 7
+  },
+  {
+   "id": "AGREEMENT_ADJ_NOUN_AREA",
+   "descripcion": "*el mismo área",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "AGREEMENT_DET_ABREV",
+   "descripcion": "concordancia determinante y abreviatura",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AGREEMENT_DET_ADJ",
+   "descripcion": "Concordancias determinante y adjetivo",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "AGREEMENT_DET_DET",
+   "descripcion": "concordancias det. + det.",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AGREEMENT_DET_GN",
+   "descripcion": "concordancia det. + grupo nominal",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "AGREEMENT_DET_NOUN",
+   "descripcion": "Concordancias determinante y sustantivo",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "AGREEMENT_DET_NOUN_EXCEPTIONS",
+   "descripcion": "Concordancias determinante y sustantivo (excepciones)",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 8
+  },
+  {
+   "id": "AGREEMENT_NUMERAL_GENDER",
+   "descripcion": "concordancia de género en numerales",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AGREEMENT_NUMERAL_PLURAL",
+   "descripcion": "concordancia número + nombre/adjetivo plural",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AGREEMENT_ORDINALS",
+   "descripcion": "concordancias ordinales: vigésima segunda / vigesimosegunda",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AGREEMENT_PARTICIPLE_NOUN",
+   "descripcion": "concordancias participio y nombre",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AGREEMENT_POSTPONED_ADJ",
+   "descripcion": "concordancia de adjetivo pospuesto a sustantivos",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "AGREEMENT_QUEDAR_VP",
+   "descripcion": "concordancia: quedar + participio + el",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "AGRREMENT_NUMBER",
+   "descripcion": "concordancia del número",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "BUENAS_TARDES",
+   "descripcion": "concordancia: buenas tardes",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "CONCORDANCIA_ADJECTIVOS_NEUTROS",
+   "descripcion": "concordancias con adjetivos neutros",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "DAR_POR_HECHO_EL",
+   "descripcion": "concordancia: dar por hecha la",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "DET_FEM_NOM_FEM",
+   "descripcion": "la agua>el agua",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EL_AGRAVANTE",
+   "descripcion": "El agravante y el atenuante",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LAS_NUMBER_MALE",
+   "descripcion": "'las tres preceptos' etcétera",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LOS_MAPUCHE",
+   "descripcion": "los mapuche/mapuches",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LOS_NUMBER_FEMALE",
+   "descripcion": "'los tres preguntas' etcétera",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LO_LA",
+   "descripcion": "confusión lo/la",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "LO_LOS",
+   "descripcion": "confusión lo/los",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "MUCHO_MAS_EDAD",
+   "descripcion": "*mucho/mucha más edad",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MULTI_ADJ",
+   "descripcion": "concordancia entre adjetivos",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "NOUN_PLURAL",
+   "descripcion": "nombre en plural",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "NOUN_PLURAL2",
+   "descripcion": "nombre en plural",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "NOUN_SINGULAR",
+   "descripcion": "nombre en singular",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 17
+  },
+  {
+   "id": "NUMERO_DE_SG_PL",
+   "descripcion": "número de + singular/plural",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "POSTPONED_ADJ_PARTICULAR",
+   "descripcion": "casos particulares de adjetivo pospuesto",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "PRIMERO_PRIMER",
+   "descripcion": "primero ministro -> primer ministro",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PRIMER_PRIMERA",
+   "descripcion": "la primer vez -> la primera vez",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "TENER_PREVISTO_EL",
+   "descripcion": "concordancia: tener/estar previsto + det.",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "TODA_EL_AGUA",
+   "descripcion": "toda el agua",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TODO_EL",
+   "descripcion": "concordancia: todo el",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TODO_LO",
+   "descripcion": "concordancia: todo lo",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TODO_MODO",
+   "descripcion": "concordancias: todo + sustantivo",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "UNO_DE_LAS",
+   "descripcion": "Concordancias de «*uno de las»",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 7
+  },
+  {
+   "id": "UNO_UNOS",
+   "descripcion": "confusión uno/unos, alguno/algunos",
+   "categoria": "AGREEMENT_NOUNS",
+   "categoria_nombre": "Concordancia en grupos nominales",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AGREEMENT_GUSTAR",
+   "descripcion": "concordancia: gustar",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "AGREEMENT_PRONOUNSUBJECT_VERB",
+   "descripcion": "Concordancias: pronombre personal (sujeto) y verbo",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 9
+  },
+  {
+   "id": "AGREEMENT_SER_ADJ_PL",
+   "descripcion": "concordancia: somos conscientes",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AGREEMENT_SER_ADJ_SG",
+   "descripcion": "concordancia: soy consciente",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AGREEMENT_SUBJECT_VERB",
+   "descripcion": "concordancia sujeto/verbo",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 8
+  },
+  {
+   "id": "AGREEMENT_SUBJECT_VERB_INTERROGATIVE",
+   "descripcion": "concordancias sujeto y verbo en interrogativas",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "AGREEMENT_SUBJECT_VERB_PL_SG",
+   "descripcion": "concordancia sujeto-verbo (ser, estar, tener...)",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AGREEMENT_SUBJECT_VERB_SG_PL",
+   "descripcion": "concordancia sujeto-verbo (ser, estar, tener...)",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "AGREEMENT_VERB_PARTICIPLE",
+   "descripcion": "*están hecho/hechos",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "CONCORDANCIAS_ATRIBUTO",
+   "descripcion": "Concordancias entre sujeto y atributo en frases copulativas",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "SUJ_PRED_ATRIB_FEM",
+   "descripcion": "Concordancia de sujeto y predicado en femenino en oraciones atributivas",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SUJ_PRED_ATRIB_MASC",
+   "descripcion": "Concordancia de sujeto y predicado en masculino en oraciones atributivas",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SUJ_PRED_ATRIB_PLURAL",
+   "descripcion": "Concordancia de sujeto y predicado en número en oraciones atributivas",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SUJ_PRED_ATRIB_SINGULAR",
+   "descripcion": "Concordancia de sujeto y predicado en singular en oraciones atributivas",
+   "categoria": "AGREEMENT_VERBS",
+   "categoria_nombre": "Concordancia sujeto/predicado",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ESTE_ESE_AQUEL_ADJETIVO",
+   "descripcion": "éste, ése, aquél -> este, ese aquel",
+   "categoria": "CAMBIOS_NORMA",
+   "categoria_nombre": "Cambios en las normas lingüísticas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "ESTE_ESE_AQUEL_NOTILDE",
+   "descripcion": "éste, ése, aquél -> este, ese aquel",
+   "categoria": "CAMBIOS_NORMA",
+   "categoria_nombre": "Cambios en las normas lingüísticas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ET_ALII",
+   "descripcion": "et alii",
+   "categoria": "CAMBIOS_NORMA",
+   "categoria_nombre": "Cambios en las normas lingüísticas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "MONOSILABOS",
+   "descripcion": "los monosílabos no llevan tilde",
+   "categoria": "CAMBIOS_NORMA",
+   "categoria_nombre": "Cambios en las normas lingüísticas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "O_NO_TILDE",
+   "descripcion": "ó/o",
+   "categoria": "CAMBIOS_NORMA",
+   "categoria_nombre": "Cambios en las normas lingüísticas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SOLO",
+   "descripcion": "sólo/solo",
+   "categoria": "CAMBIOS_NORMA",
+   "categoria_nombre": "Cambios en las normas lingüísticas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ESO",
+   "descripcion": "ESO (Educación Secundaria Obligatoria",
+   "categoria": "CASING",
+   "categoria_nombre": "Mayúsculas y minúsculas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "HOMO",
+   "descripcion": "homo/Homo",
+   "categoria": "CASING",
+   "categoria_nombre": "Mayúsculas y minúsculas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "MAYUSCULAS_INICIO_FRASE",
+   "descripcion": "mayúsculas a principio de frase",
+   "categoria": "CASING",
+   "categoria_nombre": "Mayúsculas y minúsculas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MAY_ABREVIATURA",
+   "descripcion": "mayúscula en algunas abreviaturas",
+   "categoria": "CASING",
+   "categoria_nombre": "Mayúsculas y minúsculas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MIN_DIAS_SEMANA",
+   "descripcion": "Días de la semana en minúscula",
+   "categoria": "CASING",
+   "categoria_nombre": "Mayúsculas y minúsculas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MIN_ESTACIONES",
+   "descripcion": "Estaciones del año en minúscula",
+   "categoria": "CASING",
+   "categoria_nombre": "Mayúsculas y minúsculas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MIN_MESES",
+   "descripcion": "Meses en minúscula",
+   "categoria": "CASING",
+   "categoria_nombre": "Mayúsculas y minúsculas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "UPPERCASE_SENTENCE_START",
+   "descripcion": "Comprobar si la frase empieza con una letra mayúscula",
+   "categoria": "CASING",
+   "categoria_nombre": "Mayúsculas y minúsculas",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "WHATSAPP",
+   "descripcion": "WhatsApp",
+   "categoria": "CASING",
+   "categoria_nombre": "Mayúsculas y minúsculas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "SPANISH_WRONG_WORD_IN_CONTEXT",
+   "descripcion": "Confusión según el contexto: $match",
+   "categoria": "CONFUSED_WORDS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ABAJO",
+   "descripcion": "a bajo / abajo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "ADVERBIO_MENTE",
+   "descripcion": "posterior mente -> posteriormente",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AH_HA",
+   "descripcion": "*ah/ha enviado",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ALA_A_LA",
+   "descripcion": "ala/a la",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ANO",
+   "descripcion": "ano/año",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 8
+  },
+  {
+   "id": "ASIENDO_HACIENDO",
+   "descripcion": "asiendo -> haciendo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AVECES",
+   "descripcion": "aveces/a veces",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AYA_HAYA",
+   "descripcion": "*aya/haya",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "A_FINALES",
+   "descripcion": "*al/a finales",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "A_FINES",
+   "descripcion": "a fines",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "A_VER_HABER",
+   "descripcion": "a ver->haber",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "BOCABAJO",
+   "descripcion": "bocabajo/boca abajo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CASA_CADA",
+   "descripcion": "casa -> cada",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CONFUSION_AL_LA",
+   "descripcion": "confusión al/la",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "CONFUSION_ELE_I",
+   "descripcion": "Carlos lll -> Carlos III",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "CONFUSION_I_EXCLAMACION",
+   "descripcion": "confusión i -> ¡",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CON_O_SIN",
+   "descripcion": "con *a sin -> con o sin",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DEBIDO_AUN",
+   "descripcion": "debido aun/a un",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DEBIDO_QUE",
+   "descripcion": "debido (a) que",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DEL_LA",
+   "descripcion": "confusión: del la -> de la",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DENUDO",
+   "descripcion": "denudo/desnudo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DESDE",
+   "descripcion": "des de -> desde",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DESDE_EL",
+   "descripcion": "des del -> desde el",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DES_DE",
+   "descripcion": "des -> de",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DE_BASA",
+   "descripcion": "*de/se basa",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DE_LA",
+   "descripcion": "del a/de la",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DE_LAS",
+   "descripcion": "del as/de las",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DURANTE_A",
+   "descripcion": "durante a > durante la",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DURANTE_AL",
+   "descripcion": "durante al > durante la",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EL_LA_EN_LA",
+   "descripcion": "*el/en la",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "ENSERIO",
+   "descripcion": "enserio / en serio",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ERAR",
+   "descripcion": "erar/errar",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ESO_ESE",
+   "descripcion": "eso/ese",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ESO_ESOS",
+   "descripcion": "confusión eso/esos",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ESTABAMOS",
+   "descripcion": "está vamos/estábamos",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ESTAR_PARTICIPIO_GERUNDIO",
+   "descripcion": "confusión participio/gerundio",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "ESTO_ESTE",
+   "descripcion": "esto/este",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ES_SPLIT_WORDS",
+   "descripcion": "palabras mal partidas",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "ETA_ESTA",
+   "descripcion": "eta -> esta, esa",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "E_L",
+   "descripcion": "E l -> El",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "E_SINGLE_CHAR",
+   "descripcion": "confusión e/el/en/de",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "HABER_A_VER",
+   "descripcion": "haber->a ver",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "HABER_DE_INFINITIVO",
+   "descripcion": "haber de + infinitivo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "HAY_AY",
+   "descripcion": "hay->ay",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "HA_A",
+   "descripcion": "ha -> a",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "HEMO_HEMOS",
+   "descripcion": "hemo -> hemos",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "HE_E",
+   "descripcion": "he -> e",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 8
+  },
+  {
+   "id": "HE_HA",
+   "descripcion": "*he ha",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "HICO",
+   "descripcion": "hico/hizo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "HOLA_OLA",
+   "descripcion": "hola -> ola",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "IR_GERUNDIO",
+   "descripcion": "confusión: ir + *participio/gerundio",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "IR_PARTICIPIO_GERUNDIO",
+   "descripcion": "confusión participio/gerundio",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "JAMAS",
+   "descripcion": "jamas/jamás",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "JOHNS_HOPKINS",
+   "descripcion": "Johns Hopkins",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "JUNTO_A",
+   "descripcion": "junto / junto a",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "LAMO_LLAMO",
+   "descripcion": "confusión: lamer/llamar",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "LAQUE",
+   "descripcion": "laque/la que",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LARDO_LARGO",
+   "descripcion": "lardo/largo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LEE_LE",
+   "descripcion": "confusión *lee/le",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LES_LAS",
+   "descripcion": "les -> las",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MAMA",
+   "descripcion": "mama/mamá",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "MANA_MAMA",
+   "descripcion": "cáncer de *mana/mama",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MANTELO",
+   "descripcion": "mantelo/mantenlo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MORTANDAD",
+   "descripcion": "mortandad/mortalidad",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "OJALA",
+   "descripcion": "ojala/ojalá",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "OLA_HOLA",
+   "descripcion": "ola/hola",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "ORA_HORA",
+   "descripcion": "ora/hora",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ORIGINAL_ORIGINAR",
+   "descripcion": "original -> originar",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PAPA",
+   "descripcion": "papa/papá",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "PARA_MI_ERA",
+   "descripcion": "para mi/mí era",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PAR_POR",
+   "descripcion": "par -> por",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PODAR_PODER",
+   "descripcion": "podar/poder",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "POR_NO",
+   "descripcion": "porno/por no",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PRESA_PRENSA",
+   "descripcion": "*presa/prensa",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PRONOMBRE_ENCLITICO_SEPARADO",
+   "descripcion": "pronombre enclítico separado",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 8
+  },
+  {
+   "id": "PRONOMBRE_SIN_VERBO",
+   "descripcion": "pronombre sin verbo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 14
+  },
+  {
+   "id": "PUDE_PUEDE",
+   "descripcion": "pude/puede",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "REBELAR_REVELAR",
+   "descripcion": "rebelar/revelar",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "REVERTIR_REVESTIR",
+   "descripcion": "revertir/revestir",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SABER_SABES_",
+   "descripcion": "confusión saber/sabes",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SIDO",
+   "descripcion": "sido",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "SIN_EMBRAGO",
+   "descripcion": "sin *embrago/embargo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SON_CON",
+   "descripcion": "confusión son/con",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SPELLING_ERROR_BETTER_SUGGESTIONS",
+   "descripcion": "error ortográfico (con sugerencias mejoradas)",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SUBJUNTIVO_INFINITIVO",
+   "descripcion": "*formalizase/formalizarse",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "TAL_TAN",
+   "descripcion": "tal/tan",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "TENER_QUE_INFINITIVO",
+   "descripcion": "tener que + infinitivo",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "U_NO",
+   "descripcion": "u no -> uno",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "VEMOS_HEMOS",
+   "descripcion": "vemos/hemos",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "VEN",
+   "descripcion": "confusiones ven/ver/en",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "VES_VEZ",
+   "descripcion": "ves/vez",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 11
+  },
+  {
+   "id": "VE_LE",
+   "descripcion": "*ve/le/me",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "VULVA_VUELVA",
+   "descripcion": "vulva -> vuelva",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "WRONG_IMPERATIVE",
+   "descripcion": "imperativo incorrecto",
+   "categoria": "CONFUSIONS",
+   "categoria_nombre": "Confusiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 9
+  },
+  {
+   "id": "APESAR",
+   "descripcion": "a pesar",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ARA",
+   "descripcion": "ara/hora/para",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "AUNQUE",
+   "descripcion": "aun que/aunque",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "A_TRAVES",
+   "descripcion": "través/a través",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CAYO",
+   "descripcion": "cayo/cayó",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CENYO",
+   "descripcion": "seño/ceño",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CUALQUIERA",
+   "descripcion": "cual quiera → cualquiera",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "CUIDAD_CIUDAD",
+   "descripcion": "*cuidad/ciudad",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DESDE_ERA",
+   "descripcion": "desde (que) era",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EL_MENOS",
+   "descripcion": "el menos/al menos",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "ES_SPLIT_WORDS_HYPHEN",
+   "descripcion": "palabras partidas con guión",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "GOOGLE_DOC",
+   "descripcion": "Google Doc/Docs",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "HAZMERREIR",
+   "descripcion": "hazmerreír",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LAS_MILES",
+   "descripcion": "*las/los miles",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LA_A",
+   "descripcion": "la a -> la",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LA_ESTA",
+   "descripcion": "combinación imposible: la esta",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "MASTATE",
+   "descripcion": "mastate/mataste",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PERSONES",
+   "descripcion": "persones/personas",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PLURALS",
+   "descripcion": "establecimiento s -> establecimientos",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SE_LO_ENTREGADA",
+   "descripcion": "se lo *entregada/entregara",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TAJO_TRAJO",
+   "descripcion": "tajo/trajo",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TARTA_TRATA",
+   "descripcion": "tarta/trata",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TE_NO",
+   "descripcion": "te no/no te (orden incorrecto)",
+   "categoria": "CONFUSIONS2",
+   "categoria_nombre": "Confusiones (2)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ADOLECER_CARECER",
+   "descripcion": "*adolecer/carecer",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AFORO",
+   "descripcion": "aforo/afluencia",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ARANA",
+   "descripcion": "arana/araña",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "COMPRAR_GASTAR",
+   "descripcion": "*comprar/gastar en",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ENSENAR",
+   "descripcion": "ensenar/enseñar",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EN_TANTO",
+   "descripcion": "en tanto / en cuanto",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MB",
+   "descripcion": "Mb/MB",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MONTANA",
+   "descripcion": "montana/montaña",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MONTANERO",
+   "descripcion": "montanero/montañero",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MONTANISMO",
+   "descripcion": "montanismo/montañismo",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MONTANISTA",
+   "descripcion": "montanista/montañista",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PANO",
+   "descripcion": "pano/paño",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PESTANA",
+   "descripcion": "pestana/pestaña",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PINA",
+   "descripcion": "pina/piña",
+   "categoria": "CONTEXT",
+   "categoria_nombre": "Errores según el contexto",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ADEMAS",
+   "descripcion": "ademas",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AMEN",
+   "descripcion": "amen/amén",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AMPLIA",
+   "descripcion": "amplia/amplía",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "ANIMO",
+   "descripcion": "animo -> ánimo",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AUN",
+   "descripcion": "aún -> aun",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 19
+  },
+  {
+   "id": "AUN2",
+   "descripcion": "aun -> aún",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "CELEBRE",
+   "descripcion": "celebre -> célebre",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "CIRCULO",
+   "descripcion": "circulo->círculo",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "COLERA",
+   "descripcion": "colera/cólera",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "COMO",
+   "descripcion": "como/cómo",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "COMO_COMPARATIVO",
+   "descripcion": "como comparativo, sin tilde",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CONTINUA",
+   "descripcion": "continua/continúa",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 7
+  },
+  {
+   "id": "CUAL_CON_TILDE",
+   "descripcion": "cual > cuál",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "CUAL_SIN_TILDE",
+   "descripcion": "cuál > cual",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "DANES",
+   "descripcion": "danes/danés",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DEPOSITO",
+   "descripcion": "deposito/depóstio",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "DE_TILDE",
+   "descripcion": "de/dé (dar)",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 16
+  },
+  {
+   "id": "DIACRITICS_00",
+   "descripcion": "linea/línea",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DIACRITICS_01",
+   "descripcion": "verbo/adj o nombre 01",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DIACRITICS_02",
+   "descripcion": "verbo/adj o nombre 02",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DIACRITICS_03",
+   "descripcion": "verbo/adj o nombre 03",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DIACRITICS_04",
+   "descripcion": "verbo/adj o nombre 04",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DIACRITICS_05",
+   "descripcion": "05",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DIACRITICS_06",
+   "descripcion": "06",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "DIACRITICS_CONDICIONAL",
+   "descripcion": "secundaria/secundaría",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DIACRITICS_OTHERS",
+   "descripcion": "otros casos de falta de tilde",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 27
+  },
+  {
+   "id": "DIACRITICS_SPECIAL",
+   "descripcion": "diacríticos, casos especiales",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DIACRITICS_VERB_N_ADJ",
+   "descripcion": "nombres y adjetivos con tilde",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 33
+  },
+  {
+   "id": "EL_NO_TILDE",
+   "descripcion": "él -> el",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "EL_TILDE",
+   "descripcion": "el / él",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "EMPECE",
+   "descripcion": "empece/empecé",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ESTAS_NO_TILDE",
+   "descripcion": "estás/estas",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "ESTAS_TILDE",
+   "descripcion": "estas/estás",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 9
+  },
+  {
+   "id": "ESTAS_TILDE2",
+   "descripcion": "estas/estás",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ESTA_TILDE",
+   "descripcion": "*esta/está",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 27
+  },
+  {
+   "id": "ESTE_TILDE",
+   "descripcion": "este/esté",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 10
+  },
+  {
+   "id": "EXCLAMATIVOS_TILDE",
+   "descripcion": "exclamativos con tilde",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "FALTA_ELEMENTO_ENTRE_VERBOS",
+   "descripcion": "Falta un elemento entre verbos: hay algo *(que) es claro",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "FRIO",
+   "descripcion": "frio/frío",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "FUTURO_SUBJ_IND",
+   "descripcion": "confusión cantareis/cantaréis, cantare/cantaré",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "GRAFICO",
+   "descripcion": "grafico/gráfico",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "HACIA_NO_TILDE",
+   "descripcion": "hacia -> hacía",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "HACIA_TILDE",
+   "descripcion": "hacia -> hacía",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 17
+  },
+  {
+   "id": "INGLES",
+   "descripcion": "ingles/inglés",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "INTERROGATIVAS_INDIRECTAS",
+   "descripcion": "interrogativas indirectas: el cómo, el quién",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 8
+  },
+  {
+   "id": "INTERROGATIVOS_CON_TILDE_OS",
+   "descripcion": "interrogativos con tilde",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "INTIMA",
+   "descripcion": "intima->íntima",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "IRA_TILDE",
+   "descripcion": "ira/irá",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "LA_MATRICULA",
+   "descripcion": "matricula -> matrícula",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LEGITIMA",
+   "descripcion": "legitima -> legítima",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "LIDERES",
+   "descripcion": "lideres/líderes",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LIO",
+   "descripcion": "lio/lío",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LIQUIDA",
+   "descripcion": "liquida/líquida",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MANDELA",
+   "descripcion": "Mandela -> Mándela",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MARQUES",
+   "descripcion": "marques/marqués",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MAS",
+   "descripcion": "mas/más",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "MI_SIN_TILDE",
+   "descripcion": "mí > mi",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "MI_TILDE",
+   "descripcion": "mi/mí",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 9
+  },
+  {
+   "id": "NUMERO",
+   "descripcion": "numero/número",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ORDENES",
+   "descripcion": "ordenes/órdenes",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PAGINA",
+   "descripcion": "pagina/página",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PARIS",
+   "descripcion": "Paris/París",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PASO",
+   "descripcion": "paso/pasó",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PIO",
+   "descripcion": "pio > pío",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PRACTICA",
+   "descripcion": "practica/práctica",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PROMEDIO",
+   "descripcion": "promedio/promedió",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PRORROGA",
+   "descripcion": "prorroga -> prórroga",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PUBLICO",
+   "descripcion": "publico/público",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "QUE_SIN_TILDE",
+   "descripcion": "qué -> que",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "QUE_TAL",
+   "descripcion": "que/qué tal",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "QUE_TILDE1",
+   "descripcion": "que/qué",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 7
+  },
+  {
+   "id": "QUE_TILDE2",
+   "descripcion": "que -> qué",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 28
+  },
+  {
+   "id": "QUIEN",
+   "descripcion": "quien/quién...",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "QUIEN_TILDE",
+   "descripcion": "quien -> quién",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "RELATIVOS_SIN_TILDE",
+   "descripcion": "relativos sin tilde (quien, donde...)",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "REPUBLICA",
+   "descripcion": "republica/república",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "RIO",
+   "descripcion": "rio/río",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "SABIA",
+   "descripcion": "sabia/sabía",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "SALIO",
+   "descripcion": "salio salia/salió salía",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "SE",
+   "descripcion": "se/sé",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 14
+  },
+  {
+   "id": "SERA",
+   "descripcion": "sera/será",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "SERIA",
+   "descripcion": "seria/sería",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 8
+  },
+  {
+   "id": "SERIAN",
+   "descripcion": "serian/serían",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SE_A",
+   "descripcion": "se/sé",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SE_CREO",
+   "descripcion": "confusión: se creo/creó",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "SE_CREO2",
+   "descripcion": "confusión: se creo/creó",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 7
+  },
+  {
+   "id": "SE_FIE",
+   "descripcion": "confusión: se fie/fíe",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "SI",
+   "descripcion": "si/sí",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 11
+  },
+  {
+   "id": "SI_AFIRMACION",
+   "descripcion": "si -> sí",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "SI_AFIRMACION2",
+   "descripcion": "si -> sí (afirmación)",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 14
+  },
+  {
+   "id": "SOLICITO_NO_TILDE",
+   "descripcion": "palabras sin tilde según el contexto",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "SUBJUNTIVO_FUTURO",
+   "descripcion": "confusión cantara/cantará",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "SUBJUNTIVO_INCORRECTO",
+   "descripcion": "verbo en modo subjuntivo incorrecto",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "SUBJUNTIVO_PASADO",
+   "descripcion": "confusión cante/canté",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "SUBJUNTIVO_PASADO2",
+   "descripcion": "analice/analicé ayer",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "TENIA",
+   "descripcion": "tenia/tenía",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "TERMINO",
+   "descripcion": "termino->término",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "TE_TILDE",
+   "descripcion": "té/te",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "TE_TILDE2",
+   "descripcion": "te tilde (test)",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TOCARIA",
+   "descripcion": "tocaria/tocaría",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TU_SIN_TILDE",
+   "descripcion": "tú > tu",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "TU_TILDE",
+   "descripcion": "tu / tú",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "ULTIMA",
+   "descripcion": "ultima/última",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ULTIMO",
+   "descripcion": "ultimo/últimos",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "UNUSUAL_WITHOUT_ACCENT",
+   "descripcion": "palabras usualmente con tilde",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "VARIA",
+   "descripcion": "varia/varía",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "VENIA",
+   "descripcion": "venia/venía",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "VERA",
+   "descripcion": "vera/verá",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "VIVIDAMENTE",
+   "descripcion": "vividamente/vívidamente",
+   "categoria": "DIACRITICS",
+   "categoria_nombre": "Diacríticos (tilde)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MYDIA00",
+   "descripcion": "always",
+   "categoria": "DIACRITICS_EXPERIMENTAL",
+   "categoria_nombre": "diacríticos (experimental)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MYDIA01",
+   "descripcion": "01",
+   "categoria": "DIACRITICS_EXPERIMENTAL",
+   "categoria_nombre": "diacríticos (experimental)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MYDIA02",
+   "descripcion": "02",
+   "categoria": "DIACRITICS_EXPERIMENTAL",
+   "categoria_nombre": "diacríticos (experimental)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MYDIA03",
+   "descripcion": "03",
+   "categoria": "DIACRITICS_EXPERIMENTAL",
+   "categoria_nombre": "diacríticos (experimental)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MYDIA04",
+   "descripcion": "04",
+   "categoria": "DIACRITICS_EXPERIMENTAL",
+   "categoria_nombre": "diacríticos (experimental)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MYDIA05",
+   "descripcion": "05",
+   "categoria": "DIACRITICS_EXPERIMENTAL",
+   "categoria_nombre": "diacríticos (experimental)",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "BASTANTES",
+   "descripcion": "bastantes -> bastante",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "CONCORDANCIAS_ADJ_COORD",
+   "descripcion": "concordancias de adjetivos coordinados",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CONCORDANCIA_BUEN",
+   "descripcion": "concordancia buen + nombre/adjetivo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "CONCORDANCIA_GRAN",
+   "descripcion": "concordancia gran + nombre/adjetivo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CONCORDANCIA_PRONOMBRE",
+   "descripcion": "concordancia pronombres",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "DADO_A_QUE",
+   "descripcion": "*dado a que/dado que",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DEQUEISMO",
+   "descripcion": "dequeísmo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 7
+  },
+  {
+   "id": "DETRAS_PX",
+   "descripcion": "Adverbio de posición + posesivo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "DE_GRATIS",
+   "descripcion": "«de gratis» (gratis)",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DOS_VERBOS",
+   "descripcion": "dos verbos juntos",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DOS_VERBOS_MODALES",
+   "descripcion": "dos verbos modales seguidos",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EN_BASE_A",
+   "descripcion": "en base a",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EN_BASE_AL",
+   "descripcion": "en base al",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "GROSSO_MODO",
+   "descripcion": "a grosso modo → grosso modo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "HABER_GERUNDIO",
+   "descripcion": "han *realizando/realizado",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "HAN_HABIDO",
+   "descripcion": "Uso incorrecto del plural del verbo haber",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ID_HUBO_HUBIERON",
+   "descripcion": "Uso incorrecto del plural del verbo haber",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LAS_PASO",
+   "descripcion": "las PASOS > las PASO",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LEISMO",
+   "descripcion": "leísmo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LOISMO_LAISMO",
+   "descripcion": "loísmo, laísmo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MALO_AMIGO_MAL_AMIGO",
+   "descripcion": "«malo» y «bueno» se apocopan delante de sustantivos masculinos en singular",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MUY_GRAVISIMO",
+   "descripcion": "*muy gravísimo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MUY_MUCHO",
+   "descripcion": "mucho/muy (adverbio)",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "NO_IMPERATIVO",
+   "descripcion": "no + imperativo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PARA_QUE_IND",
+   "descripcion": "para que/qué + v. ind.",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "PARTICIPIO_MS",
+   "descripcion": "haber + participio masc. sing",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "PERMITIR_QUE_A",
+   "descripcion": "permitir que/a",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "PODER_HABER",
+   "descripcion": "poder haber (concordancia)",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "PORQUE",
+   "descripcion": "porque/por que/porqué",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 22
+  },
+  {
+   "id": "PP_SE",
+   "descripcion": "te se, me se",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PREP_VERB",
+   "descripcion": "Combinación imposible: preposición + verbo conjugado",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 19
+  },
+  {
+   "id": "QUEISMO",
+   "descripcion": "Infinitivo tipo convencer + pron. pers. + que",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 11
+  },
+  {
+   "id": "SINO_SI_NO",
+   "descripcion": "sino -> si no",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "SIN_ENCAMBIO",
+   "descripcion": "sin en cambio → sin embargo, en cambio",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SI_QUIERA",
+   "descripcion": "si quiera → siquiera",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SURGIR_EFECTO",
+   "descripcion": "*surgir/surtir efecto",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TE_HAY",
+   "descripcion": "*te hay",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "VERBO_MODAL_INFINITIVO",
+   "descripcion": "verbo modal + infinitivo",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "Y_E_O_U",
+   "descripcion": "e Italia; u Honduras",
+   "categoria": "GRAMMAR",
+   "categoria_nombre": "Gramática",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "AFRENTAR_DIFICULTADES",
+   "descripcion": "afrentar dificultades o problemas (afrontar)",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ALTO_CARGO",
+   "descripcion": "*alta cargo/alto cargo",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AL_IGUAL_QUE",
+   "descripcion": "al igual *de/*a/que",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "A_CONTRAPIE",
+   "descripcion": "*a contra pie/a contrapié",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "A_PUNTO_DE",
+   "descripcion": "*apunto de/a punto de",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "CONTRACORRIENTE",
+   "descripcion": " *contracorriente, *a contra corriente",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "CONTRA_MAS",
+   "descripcion": "Contra más (cuanto más)",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CUOTA_COTA",
+   "descripcion": "cuota/cota",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DEJA_VU",
+   "descripcion": "déjà-vu",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DESTORNILLAR_RISA",
+   "descripcion": "destornillarse de risa (desternillarse)",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DHONDT",
+   "descripcion": "D'Hondt",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ENMEDIO",
+   "descripcion": "enmedio",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EN_LA_MEDIDA_EN_QUE",
+   "descripcion": "en la medida *de que/en que",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EN_RELACION_A",
+   "descripcion": "en relación a -> en relación con",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EN_RELACION_AL",
+   "descripcion": "en relación al",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EXCESO_DE_AFORO",
+   "descripcion": "exceso de aforo",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "HACE_UN_MES_ATRAS",
+   "descripcion": "*hace un mes atrás",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "HOLA_COMO_ESTAS",
+   "descripcion": "Hola, ¿cómo estás?",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 12
+  },
+  {
+   "id": "HOLA_QUE_TAL",
+   "descripcion": "hola, ¿qué tal?",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "LITROS_POR_METRO",
+   "descripcion": "litros por *metros/metro cuadrado",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LOOR",
+   "descripcion": "Loor de multitudes",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MENAGE_A_TROIS",
+   "descripcion": "ménage à trois",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MOTO_GP",
+   "descripcion": "MotoGP",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "OBEDIENCIA_DEBIDA",
+   "descripcion": "obediencia *de vida/debida",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PEARL_HARBOR",
+   "descripcion": "Pearl Harbor",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PLASMA_CONVALECIENTE",
+   "descripcion": "plasma (de) convaleciente",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PODER_VOSEO",
+   "descripcion": "poder + forma voseo",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "POR_TAL_DE",
+   "descripcion": "*por tal de",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PRET_A_PORTER",
+   "descripcion": "prêt-à-porter",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "RELACIONADO_A",
+   "descripcion": "relacionado a/con",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "RESPUESTO",
+   "descripcion": "repuesto -> respondido, respuesta",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ROMPIDO_ROTO",
+   "descripcion": "se ha rompido -> se ha roto",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "SAO_PAULO",
+   "descripcion": "São Paulo",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SIN_ECUANIME",
+   "descripcion": "sin ecuánime (sine qua non)",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TAL_ES_ASI",
+   "descripcion": "*tal es así/tanto es así",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TIRA_AFLOJA",
+   "descripcion": "tira y afloja",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "VALLA_VAYA",
+   "descripcion": "valla/vaya (ir)",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "categoria_nombre": "Expresiones incorrectas",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "VOSEO",
+   "descripcion": "Evitar formas de voseo",
+   "categoria": "LANGUAGE_VARIANTS",
+   "categoria_nombre": "Variedades de lengua",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ES_COMPOUNDS",
+   "descripcion": "Palabras compuestas con guion: $match",
+   "categoria": "MISC",
+   "categoria_nombre": "Varios",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "REP_ANTES",
+   "descripcion": "repetición: antes",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_COMPROBAR",
+   "descripcion": "repetición: comprobar",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_CREAR",
+   "descripcion": "repetición: crear",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_CREER",
+   "descripcion": "repetición: creer",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_DESPUES",
+   "descripcion": "repetición: después",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_IMPORTANTE",
+   "descripcion": "repetición: importante",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_LUGAR",
+   "descripcion": "repetición: lugar",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_PENSAR",
+   "descripcion": "repetición: pensar",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_POR_LO_TANTO",
+   "descripcion": "repetición: por lo tanto",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_REVISAR",
+   "descripcion": "repetición: revisar",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_USO",
+   "descripcion": "repetición: uso",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_VERIFICAR",
+   "descripcion": "repetición: verificar",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REP_YA_QUE",
+   "descripcion": "repetición: ya que",
+   "categoria": "MISC",
+   "categoria_nombre": "Miscellaneous",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "SPANISH_WORD_REPEAT_RULE",
+   "descripcion": "Repetición de una palabra (p. ej. 'soy soy')",
+   "categoria": "MISC",
+   "categoria_nombre": "Varios",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ACES_HACES",
+   "descripcion": "aces -> haces",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ACE_HACE",
+   "descripcion": "ace -> hace",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AGUSTO",
+   "descripcion": "agusto -> a gusto",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AH_INF",
+   "descripcion": "ah + infinitivo (a)",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ALREDEDOR",
+   "descripcion": "*(a) alrededor",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AN_PARTICIPIO",
+   "descripcion": "an + participio",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "APARTE",
+   "descripcion": "a parte/aparte",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "APARTES",
+   "descripcion": "apartes/aparte",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "APOSTROFO_ACENTO",
+   "descripcion": "cambi'o -> cambió",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 9
+  },
+  {
+   "id": "ARTICULO_EN_TOPONIMOS",
+   "descripcion": "del Cario > de El Cairo",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AUTO_NO_SEPARADO",
+   "descripcion": "prefijo auto- no separado",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "AVER_A_VER",
+   "descripcion": "aver -> a ver",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "AY_HAY",
+   "descripcion": "ay/hay",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "A_PARTICIPIO",
+   "descripcion": "a + participio",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "BIEN_VENIDO",
+   "descripcion": "bien venido > bienvenido",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CABA",
+   "descripcion": "llevar *a caba/a cabo",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "CASETE",
+   "descripcion": "casete",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CLICK_CLIC",
+   "descripcion": "click -> clic",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CONTRACCIONES",
+   "descripcion": "contracciones: del, al",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "CON_GUION",
+   "descripcion": "palabras con guion",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CURRICULUM",
+   "descripcion": "currículum / curriculum vitae",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DAR_ABASTO",
+   "descripcion": "dar *a basto/abasto",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DAR_A_LUGAR",
+   "descripcion": "dar *(a) lugar",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DEMAS",
+   "descripcion": "demás/de más",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "DESHECHO_DESECHO",
+   "descripcion": "*deshecho/desecho",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "D_ELA",
+   "descripcion": "revisar letra suelta: d, l, n",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 7
+  },
+  {
+   "id": "ECHO_HECHO",
+   "descripcion": "*echo/hecho",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ENVIO_ACENTO",
+   "descripcion": "envio -> envío/envió",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 11
+  },
+  {
+   "id": "EN_TORNO",
+   "descripcion": "entorno/en torno",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "EXPRIMER",
+   "descripcion": "exprimer -> ex primer",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "EX_ALTO_CARGO",
+   "descripcion": "exalto cargo (ex alto cargo)",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "E_PARTICIPIO",
+   "descripcion": "e/he + participio",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "FITOZOOSANITARIO",
+   "descripcion": "fitozoosanitario",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "HABER_AVER",
+   "descripcion": "Uso incorrecto de «haber» por «a ver»",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "HAIGA",
+   "descripcion": "haiga -> haya",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "HALLA_HAYA",
+   "descripcion": "halla/haya",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "HAYA_HALLA",
+   "descripcion": "haya/halla",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "HAZ_HAS",
+   "descripcion": "haz/has",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "HECHO_ECHO",
+   "descripcion": "*hecho/echo",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "HIPER",
+   "descripcion": "híper/hiper-",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "INDOCHINA",
+   "descripcion": "Indoxhina",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "INFINITIVO_LA",
+   "descripcion": "acabarla/acabar la",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LLEVAR_ACABO",
+   "descripcion": "llevar *acabo/a cabo",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "NO_SEPARADO",
+   "descripcion": "palabras no separadas",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 85
+  },
+  {
+   "id": "NUMBERS_IN_WORDS",
+   "descripcion": "Numbers in words",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ONOMATOPEYAS",
+   "descripcion": "onomatopeyas",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "PLURAL_SEPARADO",
+   "descripcion": "marca de plural separada",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "PREFIJOS_JUNTOS_EN_DICCIONARIO",
+   "descripcion": "prefijos escritos juntos: *anti occidental",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PREFIJO_CUASI",
+   "descripcion": "cuasi-veraniego -> cuasiveraniego",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PREFIJO_POST",
+   "descripcion": "pos-operatorio -> posoperatorio, postoperatorio",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PRON_HABER_PARTICIPIO",
+   "descripcion": "pronombre + haber + participio",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PUNTO_LETRA",
+   "descripcion": "acabad.a -> acabada.",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "ROMAN_NUMERALS_CHECK",
+   "descripcion": "comprueba números romanos",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "R_RR",
+   "descripcion": "-rr- en prefijos",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SEPARADO",
+   "descripcion": "palabras que se escriben separadas",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "SE_HALLA_SE_HAYA",
+   "descripcion": "se halla / se haya",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SE_HALLA_SE_HAYA_PARTICIPIO",
+   "descripcion": "se halla / se haya",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "SHAMPOO_CHAMPU",
+   "descripcion": "shampoo -> champú",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SIGLAS",
+   "descripcion": "siglas",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "SINGLE_CHARACTER",
+   "descripcion": "carácter único en minúscula",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "SOBRETODO",
+   "descripcion": "sobretodo/sobre todo",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SUGERENCIAS_ANTE",
+   "descripcion": "error de ortografía: -ante",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SUPER",
+   "descripcion": "super/súper/super-",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 9
+  },
+  {
+   "id": "TIK_TOK",
+   "descripcion": "TikTok",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TOMAS",
+   "descripcion": "tomas/Tomás",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TV",
+   "descripcion": "tv/TV",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "UDS_VDS",
+   "descripcion": "uds -> Uds.",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "USO_HUSO",
+   "descripcion": "uso/huso horario",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "VOY_HA_INF",
+   "descripcion": "ir ha + infinitivo (a)",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "VOY_INF",
+   "descripcion": "ir + infinitivo (a)",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "YOGURT_YOGUR",
+   "descripcion": "yogurt -> yogur",
+   "categoria": "MISSPELLING",
+   "categoria_nombre": "Ortografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ES_MULTITOKEN_SPELLING_FOUR",
+   "descripcion": "errores de ortografía en nombres propios (4 elementos)",
+   "categoria": "MULTITOKEN_SPELLING",
+   "categoria_nombre": "Errores ortográficos",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ES_MULTITOKEN_SPELLING_HYPHEN",
+   "descripcion": "errores de ortografía en nombres propios con guion",
+   "categoria": "MULTITOKEN_SPELLING",
+   "categoria_nombre": "Errores ortográficos",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "ES_MULTITOKEN_SPELLING_THREE",
+   "descripcion": "errores de ortografía en nombres propios (3 elementos)",
+   "categoria": "MULTITOKEN_SPELLING",
+   "categoria_nombre": "Errores ortográficos",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "ES_MULTITOKEN_SPELLING_TWO",
+   "descripcion": "errores de ortografía en nombres propios (dos elementos)",
+   "categoria": "MULTITOKEN_SPELLING",
+   "categoria_nombre": "Errores ortográficos",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "ASI",
+   "descripcion": "así/asín/asina",
+   "categoria": "PREFERABLE_EXPRESSIONS",
+   "categoria_nombre": "expresiones preferibles",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "COMPLEJIZAR",
+   "descripcion": "complejizar/complicar",
+   "categoria": "PREFERABLE_EXPRESSIONS",
+   "categoria_nombre": "expresiones preferibles",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MAS_BUENA",
+   "descripcion": "más + bueno/malo (mejor/peor)",
+   "categoria": "PREFERABLE_EXPRESSIONS",
+   "categoria_nombre": "expresiones preferibles",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MAS_MALA",
+   "descripcion": "más + bueno/malo (mejor/peor)",
+   "categoria": "PREFERABLE_EXPRESSIONS",
+   "categoria_nombre": "expresiones preferibles",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MEXICO",
+   "descripcion": "México/Méjico",
+   "categoria": "PREFERABLE_EXPRESSIONS",
+   "categoria_nombre": "expresiones preferibles",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "NADIE",
+   "descripcion": "nadie/naide",
+   "categoria": "PREFERABLE_EXPRESSIONS",
+   "categoria_nombre": "expresiones preferibles",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PA_PARA",
+   "descripcion": "pa -> para",
+   "categoria": "PREFERABLE_EXPRESSIONS",
+   "categoria_nombre": "expresiones preferibles",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PER_CAPITA",
+   "descripcion": "per cápita",
+   "categoria": "PREFERABLE_EXPRESSIONS",
+   "categoria_nombre": "expresiones preferibles",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "DEPENDER_DE",
+   "descripcion": "depender *en/de",
+   "categoria": "PREPOSITIONS",
+   "categoria_nombre": "Preposiciones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DESCONFIAR_DE",
+   "descripcion": "desconfiar *en/de",
+   "categoria": "PREPOSITIONS",
+   "categoria_nombre": "Preposiciones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "ENFRENTARSE_ANTE",
+   "descripcion": "enfrentarse *ante/con",
+   "categoria": "PREPOSITIONS",
+   "categoria_nombre": "Preposiciones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "EQUIVALENTE_A",
+   "descripcion": "equivalente a",
+   "categoria": "PREPOSITIONS",
+   "categoria_nombre": "Preposiciones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "INSISTIR_DE",
+   "descripcion": "insistir *de/en",
+   "categoria": "PREPOSITIONS",
+   "categoria_nombre": "Preposiciones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "BARBRA_STREISAND",
+   "descripcion": "Barbra Streisand",
+   "categoria": "PROPER_NOUNS",
+   "categoria_nombre": "nombres propios",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "JANE_AUSTEN",
+   "descripcion": "Jane Austen",
+   "categoria": "PROPER_NOUNS",
+   "categoria_nombre": "nombres propios",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "JANE_FONDA",
+   "descripcion": "Jane Fonda",
+   "categoria": "PROPER_NOUNS",
+   "categoria_nombre": "nombres propios",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "KATHARINE_HEPBURN",
+   "descripcion": "Katharine Hepburn",
+   "categoria": "PROPER_NOUNS",
+   "categoria_nombre": "nombres propios",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LIBREOFFICE",
+   "descripcion": "LibreOffice",
+   "categoria": "PROPER_NOUNS",
+   "categoria_nombre": "nombres propios",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "NUNEZ_FEIJOO",
+   "descripcion": "Núñez Feijóo",
+   "categoria": "PROPER_NOUNS",
+   "categoria_nombre": "nombres propios",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PERSONAJES_FAMOSOS",
+   "descripcion": "nombres de personajes famosos",
+   "categoria": "PROPER_NOUNS",
+   "categoria_nombre": "nombres propios",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 21
+  },
+  {
+   "id": "ANOS_SIN_PUNTO",
+   "descripcion": "años y números de página sin punto: *1.950",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 8
+  },
+  {
+   "id": "APOSTROFO_ANO",
+   "descripcion": "los '90 > los 90",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "COMA_SUJETO_PREDICADO",
+   "descripcion": "coma incorrecta entre sujeto y predicado",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "COMA_Y_PUNTO",
+   "descripcion": "dos signos de puntuación: coma y punto",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "COMMA_ADVERB",
+   "descripcion": "coma en adverbio al principio de frase",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "COMMA_MARCADOR_DISCURSIVO",
+   "descripcion": "coma después de marcador discursivo",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 12
+  },
+  {
+   "id": "COMMA_PERO",
+   "descripcion": "coma antes de 'pero'",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "COMMA_REPETITION",
+   "descripcion": "coma en repeticiones",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "COMMA_SINO",
+   "descripcion": "coma antes de 'sino'",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "COMMA_SINO2",
+   "descripcion": "coma antes de 'sino'",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "DECIMAL_COMMA",
+   "descripcion": "Coma y no punto en números decimales",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "DOUBLE_PUNCTUATION",
+   "descripcion": "Dos puntos o comas consecutivos",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ES_UNPAIRED_BRACKETS",
+   "descripcion": "Paréntesis, comillas, signos de exclamación, interrogación y similares desparejados",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "MISSING_COMMA",
+   "descripcion": "falta de coma",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 13
+  },
+  {
+   "id": "MISSING_POINT",
+   "descripcion": "falta de punto",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MUCHO_NF",
+   "descripcion": "mucho + nombre femenino",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "POR_CIERTO",
+   "descripcion": "por cierto(,)",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PUESTO_QUE",
+   "descripcion": "puesto que (con coma)",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PUES_COMAS",
+   "descripcion": "pues (comas)",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "THOUSANDS_SEPARATOR",
+   "descripcion": "separador de millares",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "YA_QUE",
+   "descripcion": "ya que (con coma previa)",
+   "categoria": "PUNCTUATION",
+   "categoria_nombre": "Puntuación",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ETCETERA",
+   "descripcion": "etc...",
+   "categoria": "REDUNDANCIES",
+   "categoria_nombre": "Redundancias",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 10
+  },
+  {
+   "id": "LAS_TIAS_Y_LOS_TIOS",
+   "descripcion": "Redundancia neutro - femenino + masculino con partículas",
+   "categoria": "REDUNDANCIES",
+   "categoria_nombre": "Redundancias",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "LOS_TIOS_Y_LAS_TIAS",
+   "descripcion": "Redundancia neutro - masculino + femenino con partículas",
+   "categoria": "REDUNDANCIES",
+   "categoria_nombre": "Redundancias",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "OROGRAFIA_DEL_TERRENO",
+   "descripcion": "redundancia: orografía del terreno",
+   "categoria": "REDUNDANCIES",
+   "categoria_nombre": "Redundancias",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "TODAS_Y_TODOS",
+   "descripcion": "Redundancia neutro - femenino + masculino",
+   "categoria": "REDUNDANCIES",
+   "categoria_nombre": "Redundancias",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "TODOS_Y_TODAS",
+   "descripcion": "Redundancia neutro - masculino + femenino",
+   "categoria": "REDUNDANCIES",
+   "categoria_nombre": "Redundancias",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ES_NO_ES",
+   "descripcion": "*es no es",
+   "categoria": "REPETITIONS",
+   "categoria_nombre": "repeticiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PHRASE_REPETITION",
+   "descripcion": "Repetición de dos palabras ('en casa en casa')",
+   "categoria": "REPETITIONS",
+   "categoria_nombre": "repeticiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "QUE_QUE",
+   "descripcion": "que y que",
+   "categoria": "REPETITIONS",
+   "categoria_nombre": "repeticiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "REPETEAD_ELEMENTS",
+   "descripcion": "elementos repetidos incorrectamente",
+   "categoria": "REPETITIONS",
+   "categoria_nombre": "repeticiones",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ES_REPEATEDWORDS",
+   "descripcion": "Sinónimos para palabras repetidas.",
+   "categoria": "REPETITIONS_STYLE",
+   "categoria_nombre": "Repeticiones (estilo)",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "REPEATED_WORDS",
+   "descripcion": "palabras repetidas (test)",
+   "categoria": "REPETITIONS_STYLE",
+   "categoria_nombre": "Repeticiones (estilo)",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "SPANISH_WORD_REPEAT_BEGINNING_RULE",
+   "descripcion": "Dos frases consecutivas comienzan con la misma palabra.",
+   "categoria": "REPETITIONS_STYLE",
+   "categoria_nombre": "Repeticiones (estilo)",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "ANY20011_2011",
+   "descripcion": "*20011/2011",
+   "categoria": "SEMANTICS",
+   "categoria_nombre": "Semàntica",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DATE_NEW_YEAR",
+   "descripcion": "Año nuevo",
+   "categoria": "SEMANTICS",
+   "categoria_nombre": "Semàntica",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ES_DATE_WEEKDAY",
+   "descripcion": "Fecha incorrecta",
+   "categoria": "SEMANTICS",
+   "categoria_nombre": "Semàntica",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "ES_DATE_WEEKDAY_CURRENTYEAR",
+   "descripcion": "Fecha incorrecta",
+   "categoria": "SEMANTICS",
+   "categoria_nombre": "Semàntica",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "INVIERNO_DDDDD",
+   "descripcion": "invierno 20211 (2021)",
+   "categoria": "SEMANTICS",
+   "categoria_nombre": "Semàntica",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "NUMBER_DAYS_MONTH",
+   "descripcion": "día máximo del mes (28, 29, 30, 31)",
+   "categoria": "SEMANTICS",
+   "categoria_nombre": "Semàntica",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 15
+  },
+  {
+   "id": "TOO_LONG_PARAGRAPH",
+   "descripcion": "Legibilidad: el párrafo tiene más de 220 palabras",
+   "categoria": "STYLE",
+   "categoria_nombre": "Estilo",
+   "apagada_por_defecto": true,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "TOO_LONG_SENTENCE",
+   "descripcion": "Legibilidad: oración con más de 60 palabras",
+   "categoria": "STYLE",
+   "categoria_nombre": "Estilo",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "ABREVIATURA_NUMERO",
+   "descripcion": "abreviatura de número",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ABREVIATURA_PAGINA",
+   "descripcion": "abreviatura de página",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "ABREVIATURA_SIGLO",
+   "descripcion": "punto en abreviatura de siglo (s.)",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "ABREVIATURA_TELEFONO",
+   "descripcion": "abreviatura de teléfono",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "ABREV_HORA",
+   "descripcion": "abreviatura de horas, gramos",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 7
+  },
+  {
+   "id": "ABREV_ORDINALES",
+   "descripcion": "abreviatura de ordinales",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 6
+  },
+  {
+   "id": "AM_PM",
+   "descripcion": "AM/PM",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "ARROWS",
+   "descripcion": "Flechas: →",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "CAPITALIZATION_AFTER_QUESTION_MARK",
+   "descripcion": "Mayúscula después de interrogante",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "COMILLAS_APOSTROFO",
+   "descripcion": "Confusión comillas de apertura/apóstrofo",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "COMMA_PARENTHESIS_WHITESPACE",
+   "descripcion": "Espacios en blanco antes de coma y antes/después de paréntesis",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "CUATRO_PUNTOS",
+   "descripcion": "más de tres puntos suspensivos",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "DECADAS_1920",
+   "descripcion": "años *20's/*20s/20",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 4
+  },
+  {
+   "id": "DEGREE_CHAR",
+   "descripcion": "carácter equivocado de grados",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "DOBLE_ESPACIO",
+   "descripcion": "doble espacio",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ESPACIO_DESPUES_DE_PUNTO",
+   "descripcion": "comprueba que hay espacio después de punto",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 10
+  },
+  {
+   "id": "ES_INITIAL_QUESTION_MARK",
+   "descripcion": "Signos de exclamación/interrogación desparejados",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "ES_QUESTION_MARK",
+   "descripcion": "Signos de exclamación / interrogación desparejados",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "INCORRECT_SPACES",
+   "descripcion": "espacios sobrantes",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 7
+  },
+  {
+   "id": "ORDINAL_CHAR",
+   "descripcion": "carácter equivocado en ordinales",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "PUNTO_EN_ABREVIATURAS",
+   "descripcion": "Punto en abreviaturas: pág., núm., etc.",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 5
+  },
+  {
+   "id": "P_EJ",
+   "descripcion": "Puntuación en: p. ej.",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "SPACE_UNITIES",
+   "descripcion": "espacio en unidades",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 3
+  },
+  {
+   "id": "SUPERINDEX",
+   "descripcion": "superíndices en unidades: m2/m²",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 2
+  },
+  {
+   "id": "WHITESPACE_RULE",
+   "descripcion": "Múltiples espacios en blanco (formato incorrecto)",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": true,
+   "variantes": 1
+  },
+  {
+   "id": "WRONG_DASH",
+   "descripcion": "Carácter de guion incorrecto (u+2500...)",
+   "categoria": "TYPOGRAPHY",
+   "categoria_nombre": "Tipografía",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ES_SIMPLE_REPLACE_SIMPLE",
+   "descripcion": "Palabra incorrecta: $match",
+   "categoria": "TYPOS",
+   "categoria_nombre": "Posible error ortográfico",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ES_SIMPLE_REPLACE_VERBS",
+   "descripcion": "Detecta verbos incorrectos y propone sugerencias.",
+   "categoria": "TYPOS",
+   "categoria_nombre": "Posible error ortográfico",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "MORFOLOGIK_RULE_ES",
+   "descripcion": "Posible error de ortografía",
+   "categoria": "TYPOS",
+   "categoria_nombre": "Posible error ortográfico",
+   "apagada_por_defecto": false,
+   "texto_completo": false,
+   "variantes": 1
+  },
+  {
+   "id": "ES_WIKIPEDIA_COMMON_ERRORS",
+   "descripcion": "Errores frecuentes en los artículos de la Wikipedia",
+   "categoria": "WIKIPEDIA",
+   "categoria_nombre": "Reglas específicas para Wikipedia",
+   "apagada_por_defecto": true,
+   "texto_completo": false,
+   "variantes": 1
+  }
+ ],
+ "categorias": [
+  {
+   "id": "CAMBIOS_NORMA",
+   "nombre": "Cambios en las normas lingüísticas",
+   "reglas": 6
+  },
+  {
+   "id": "AGREEMENT_NOUNS",
+   "nombre": "Concordancia en grupos nominales",
+   "reglas": 41
+  },
+  {
+   "id": "AGREEMENT_VERBS",
+   "nombre": "Concordancia sujeto/predicado",
+   "reglas": 14
+  },
+  {
+   "id": "CONFUSED_WORDS",
+   "nombre": "Confusiones",
+   "reglas": 1
+  },
+  {
+   "id": "CONFUSIONS",
+   "nombre": "Confusiones",
+   "reglas": 94
+  },
+  {
+   "id": "CONFUSIONS2",
+   "nombre": "Confusiones (2)",
+   "reglas": 23
+  },
+  {
+   "id": "DIACRITICS_EXPERIMENTAL",
+   "nombre": "diacríticos (experimental)",
+   "reglas": 6
+  },
+  {
+   "id": "DIACRITICS",
+   "nombre": "Diacríticos (tilde)",
+   "reglas": 109
+  },
+  {
+   "id": "MULTITOKEN_SPELLING",
+   "nombre": "Errores ortográficos",
+   "reglas": 4
+  },
+  {
+   "id": "CONTEXT",
+   "nombre": "Errores según el contexto",
+   "reglas": 14
+  },
+  {
+   "id": "STYLE",
+   "nombre": "Estilo",
+   "reglas": 2
+  },
+  {
+   "id": "INCORRECT_EXPRESSIONS",
+   "nombre": "Expresiones incorrectas",
+   "reglas": 37
+  },
+  {
+   "id": "PREFERABLE_EXPRESSIONS",
+   "nombre": "expresiones preferibles",
+   "reglas": 8
+  },
+  {
+   "id": "GRAMMAR",
+   "nombre": "Gramática",
+   "reglas": 39
+  },
+  {
+   "id": "CASING",
+   "nombre": "Mayúsculas y minúsculas",
+   "reglas": 9
+  },
+  {
+   "id": "PROPER_NOUNS",
+   "nombre": "nombres propios",
+   "reglas": 7
+  },
+  {
+   "id": "MISSPELLING",
+   "nombre": "Ortografía",
+   "reglas": 71
+  },
+  {
+   "id": "TYPOS",
+   "nombre": "Posible error ortográfico",
+   "reglas": 3
+  },
+  {
+   "id": "PREPOSITIONS",
+   "nombre": "Preposiciones",
+   "reglas": 5
+  },
+  {
+   "id": "PUNCTUATION",
+   "nombre": "Puntuación",
+   "reglas": 21
+  },
+  {
+   "id": "REDUNDANCIES",
+   "nombre": "Redundancias",
+   "reglas": 6
+  },
+  {
+   "id": "WIKIPEDIA",
+   "nombre": "Reglas específicas para Wikipedia",
+   "reglas": 1
+  },
+  {
+   "id": "REPETITIONS",
+   "nombre": "repeticiones",
+   "reglas": 4
+  },
+  {
+   "id": "REPETITIONS_STYLE",
+   "nombre": "Repeticiones (estilo)",
+   "reglas": 3
+  },
+  {
+   "id": "SEMANTICS",
+   "nombre": "Semàntica",
+   "reglas": 6
+  },
+  {
+   "id": "TYPOGRAPHY",
+   "nombre": "Tipografía",
+   "reglas": 26
+  },
+  {
+   "id": "ACCURATE_TYPOGRAPHY",
+   "nombre": "tipografía avanzada",
+   "reglas": 3
+  },
+  {
+   "id": "LANGUAGE_VARIANTS",
+   "nombre": "Variedades de lengua",
+   "reglas": 1
+  },
+  {
+   "id": "MISC",
+   "nombre": "Varios",
+   "reglas": 15
+  }
+ ]
+}

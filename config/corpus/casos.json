@@ -1,0 +1,278 @@
+{
+ "descripcion": "Corpus sintético etiquetado (documentos FICTICIOS). Cada caso declara qué reglas deben detectarse (esperado) y cuáles no (no_esperado), por número de párrafo. Lo usan app/editorial/evaluar.py y las pruebas automáticas.",
+ "casos": [
+  {
+   "id": "citas_basicas",
+   "parrafos": [
+    {
+     "texto": "Un artículo ficticio sobre escuelas",
+     "estilo": "Title"
+    },
+    "Pérez et. al. (2019) sostienen que la escuela cambia con el tiempo y con la comunidad (Gómez 2018).",
+    "Según López & Díaz (2020), el 25% de los docentes participa de las jornadas institucionales.",
+    {
+     "texto": "Referencias",
+     "estilo": "Heading 1"
+    },
+    "Gómez, A. (2018). Título ficticio. Editorial Imaginaria.",
+    "López, M., y Díaz, R. (2020). Otro título. Revista Inventada, 2(1), 1-5. doi:10.1234/abc",
+    "Pérez, J., Ruiz, A., y Sosa, B. (2019). Libro ficticio. Editorial Imaginaria."
+   ],
+   "esperado": [
+    {
+     "regla": "APA7.CITAS.ET_AL_FORMA",
+     "parrafo": 2,
+     "fragmento": "et. al."
+    },
+    {
+     "regla": "APA7.CITAS.COMA_AUTOR_ANIO",
+     "parrafo": 2
+    },
+    {
+     "regla": "APA7.CITAS.Y_NO_AMPERSAND",
+     "parrafo": 3,
+     "fragmento": "&"
+    },
+    {
+     "regla": "RAE.PORCENTAJE.ESPACIO",
+     "parrafo": 3,
+     "fragmento": "%"
+    },
+    {
+     "regla": "APA7.REF.DOI_FORMATO",
+     "parrafo": 6,
+     "fragmento": "doi:"
+    }
+   ],
+   "no_esperado": [
+    {
+     "regla": "APA7.CITAS.SIN_REFERENCIA"
+    },
+    {
+     "regla": "APA7.REF.NO_CITADA"
+    },
+    {
+     "regla": "APA7.REF.ORDEN_ALFABETICO"
+    }
+   ]
+  },
+  {
+   "id": "prefijos_y_millares",
+   "parrafos": [
+    "Un enfoque socio-ecológico reunió a 1.000 personas y 12.500 hogares, según la Ley 26.150 y la campaña anti-OTAN."
+   ],
+   "esperado": [
+    {
+     "regla": "RAE.PREFIJOS.SOLDADO",
+     "parrafo": 1,
+     "fragmento": "socio-ecológico"
+    },
+    {
+     "regla": "RAE.NUMEROS.MILLARES",
+     "parrafo": 1,
+     "fragmento": "1.000"
+    },
+    {
+     "regla": "RAE.NUMEROS.MILLARES",
+     "parrafo": 1,
+     "fragmento": "12.500"
+    }
+   ],
+   "no_esperado": []
+  },
+  {
+   "id": "localizador",
+   "parrafos": [
+    "«La escuela es un espacio de disputa permanente entre actores» (Pérez, 2019).",
+    "«La comunidad sostiene la escuela en los momentos difíciles» (Pérez, 2019, p. 45).",
+    "Como dice Pérez (2019), «la escuela no es neutral ante los conflictos» en su análisis.",
+    {
+     "texto": "Referencias",
+     "estilo": "Heading 1"
+    },
+    "Pérez, J. (2019). Libro ficticio. Editorial Imaginaria."
+   ],
+   "esperado": [
+    {
+     "regla": "APA7.CITAS.LOCALIZADOR_TEXTUAL",
+     "parrafo": 1
+    },
+    {
+     "regla": "APA7.CITAS.LOCALIZADOR_TEXTUAL",
+     "parrafo": 3
+    }
+   ],
+   "no_esperado": [
+    {
+     "regla": "APA7.CITAS.SIN_REFERENCIA"
+    }
+   ]
+  },
+  {
+   "id": "lista_de_referencias",
+   "parrafos": [
+    "Según Torres (2017) y Abad (2015), la gestión importa (Torres, 2016).",
+    {
+     "texto": "Referencias",
+     "estilo": "Heading 1"
+    },
+    "Torres, L. (2017). Gestión ficticia. Editorial Imaginaria.",
+    "Abad, P. (2015). Escuelas inventadas. Editorial Imaginaria.",
+    "Abad, P. (2015). Escuelas inventadas. Editorial Imaginaria.",
+    "Zamora, Q. (2010). Obra que nadie cita. Editorial Imaginaria.",
+    "Ríos, S., & Vega, T. (2012). Otra obra. Editorial Imaginaria."
+   ],
+   "esperado": [
+    {
+     "regla": "APA7.REF.ORDEN_ALFABETICO",
+     "parrafo": 4
+    },
+    {
+     "regla": "APA7.REF.DUPLICADAS",
+     "parrafo": 5
+    },
+    {
+     "regla": "APA7.REF.NO_CITADA",
+     "parrafo": 6
+    },
+    {
+     "regla": "APA7.REF.NO_CITADA",
+     "parrafo": 7
+    },
+    {
+     "regla": "APA7.REF.Y_NO_AMPERSAND",
+     "parrafo": 7,
+     "fragmento": "&"
+    },
+    {
+     "regla": "APA7.CITAS.ANO_DISTINTO",
+     "parrafo": 1
+    },
+    {
+     "regla": "APA7.REF.ORDEN_ALFABETICO",
+     "parrafo": 7
+    }
+   ],
+   "no_esperado": [
+    {
+     "regla": "APA7.CITAS.SIN_REFERENCIA"
+    }
+   ]
+  },
+  {
+   "id": "forma_de_las_citas",
+   "parrafos": [
+    "Hubo antecedentes (Pérez, Gómez y López, 2019) y otros estudios (Ruiz, 2019, pág. 4).",
+    "Se discutió (Sosa, s/f) y se amplió (Mora, 2019, Vidal, 2020) en el mismo período (Holguín, 2003, 2001)."
+   ],
+   "esperado": [
+    {
+     "regla": "APA7.CITAS.ET_AL_TRES",
+     "parrafo": 1
+    },
+    {
+     "regla": "APA7.CITAS.FORMA_LOCALIZADOR",
+     "parrafo": 1,
+     "fragmento": "pág."
+    },
+    {
+     "regla": "APA7.CITAS.SIN_FECHA",
+     "parrafo": 2,
+     "fragmento": "s/f"
+    },
+    {
+     "regla": "APA7.CITAS.PUNTO_Y_COMA_OBRAS",
+     "parrafo": 2,
+     "fragmento": ","
+    },
+    {
+     "regla": "APA7.CITAS.MISMO_AUTOR_ANIOS",
+     "parrafo": 2
+    }
+   ],
+   "no_esperado": []
+  },
+  {
+   "id": "encabezados_numerados",
+   "parrafos": [
+    {
+     "texto": "1. Introducción",
+     "estilo": "Heading 1"
+    },
+    "El texto del cuerpo, que no lleva número, sigue después del encabezado sin problemas de ninguna clase.",
+    {
+     "texto": "Marco teórico",
+     "estilo": "Heading 1"
+    }
+   ],
+   "esperado": [
+    {
+     "regla": "APA7.FORMATO.ENCABEZADOS_SIN_NUMERO",
+     "parrafo": 1
+    }
+   ],
+   "no_esperado": []
+  },
+  {
+   "id": "texto_correcto",
+   "parrafos": [
+    {
+     "texto": "Escuela y comunidad en un caso ficticio",
+     "estilo": "Title"
+    },
+    "Pérez et al. (2019) sostienen que la escuela cambia con la comunidad (Gómez, 2018; López y Díaz, 2020).",
+    "El 25 % de los docentes participó, es decir, 1000 personas en 12 500 hogares de la región socioecológica.",
+    "«La escuela es un espacio de disputa permanente entre actores» (Pérez et al., 2019, p. 45).",
+    {
+     "texto": "Referencias",
+     "estilo": "Heading 1"
+    },
+    "Gómez, A. (2018). Título ficticio. Editorial Imaginaria.",
+    "López, M., y Díaz, R. (2020). Otro título. Revista Inventada, 2(1), 1-5. https://doi.org/10.1234/abc",
+    "Pérez, J., Ruiz, A., y Sosa, B. (2019). Libro ficticio. Editorial Imaginaria."
+   ],
+   "esperado": [],
+   "no_esperado": [
+    {
+     "regla": "APA7.CITAS.ET_AL_FORMA"
+    },
+    {
+     "regla": "APA7.CITAS.COMA_AUTOR_ANIO"
+    },
+    {
+     "regla": "APA7.CITAS.Y_NO_AMPERSAND"
+    },
+    {
+     "regla": "RAE.PORCENTAJE.ESPACIO"
+    },
+    {
+     "regla": "RAE.NUMEROS.MILLARES"
+    },
+    {
+     "regla": "RAE.PREFIJOS.SOLDADO"
+    },
+    {
+     "regla": "APA7.CITAS.LOCALIZADOR_TEXTUAL"
+    },
+    {
+     "regla": "APA7.CITAS.SIN_REFERENCIA"
+    },
+    {
+     "regla": "APA7.REF.NO_CITADA"
+    },
+    {
+     "regla": "APA7.REF.ORDEN_ALFABETICO"
+    },
+    {
+     "regla": "APA7.REF.DOI_FORMATO"
+    },
+    {
+     "regla": "APA7.REF.SIN_PUNTO_TRAS_ENLACE"
+    },
+    {
+     "regla": "APA7.CITAS.PUNTO_Y_COMA_OBRAS"
+    }
+   ]
+  }
+ ]
+}
