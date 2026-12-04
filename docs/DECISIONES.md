@@ -70,3 +70,10 @@ nuevas o erratas.
   factible (LanguageTool 6.6 incluye unos 30 idiomas), pero exige separar
   catálogos y políticas por idioma y escribir paquetes propios para cada uno.
 - **Quién:** persona usuaria.
+
+## D-007 · Titular de la licencia y primera versión (2026-12-04)
+
+- **Qué:** el titular de `LICENSE` pasa a ser Juan Pablo Calderon <juan.pablo.calderon0@gmail.com>, en lugar de
+  «Autores de asistente-editorial-offline» (D-003). Se publica la versión
+  **v0.1.0** en Releases con el flujo «Paquetes».
+- **Quién:** persona usuaria.

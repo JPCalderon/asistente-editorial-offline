@@ -21,7 +21,7 @@ cómo probar, próximos pasos y trampas conocidas.
    reescribir historial, `push --force`, borrar ramas o etiquetas, publicar
    versiones (Releases), fusionar PR.
 4. **Todo se documenta en `docs/`.** Cada decisión va como entrada nueva en
-   `docs/DECISIONES.md` (D-007 en adelante), indicando quién decidió. Si
+   `docs/DECISIONES.md` (D-008 en adelante), indicando quién decidió. Si
    cambia el estado, se agrega una entrada fechada en `docs/PLAN.md`. Los
    documentos históricos no se reescriben: se agregan entradas o erratas.
 5. **Idioma:** español rioplatense, en la documentación, la interfaz y los
